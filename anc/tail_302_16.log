@@ -1,0 +1,242 @@
+eps in [0, [0.00020695364238410596026490066225165562914 +/- 2.15e-43]]
+  sigma* in [-1.37 +/- 5.24e-3]  G'(I) = [1e+0 +/- 0.477]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.82e-3]   s1(pi/2) = [0.484 +/- 9.33e-4]
+  min D lower bound = 0.92218769920873455703258514404296875000
+  Z(S/2) in [-1.057273, -0.942916]   Z'(S/2) in [-1.865221, -1.635641]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.058290, 3.944095]  (using Z(S/2) = -1 exactly: [3.271283, 3.730441] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.2 s)
+eps in [[0.00020695364238410596026490066225165562914 +/- 1.65e-42], [0.00041390728476821192052980132450331125828 +/- 4.30e-43]]
+  sigma* in [-1.37 +/- 5.24e-3]  G'(I) = [1e+0 +/- 0.477]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.78e-3]   s1(pi/2) = [0.484 +/- 9.47e-4]
+  min D lower bound = 0.92202531322254799306392669677734375000
+  Z(S/2) in [-1.057346, -0.942843]   Z'(S/2) in [-1.865360, -1.635487]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.057695, 3.944663]  (using Z(S/2) = -1 exactly: [3.270975, 3.730720] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.4 s)
+eps in [[0.00041390728476821192052980132450331125828 +/- 3.30e-42], [0.00062086092715231788079470198675496688742 +/- 2.08e-42]]
+  sigma* in [-1.37 +/- 5.23e-3]  G'(I) = [1e+0 +/- 0.478]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.73e-3]   s1(pi/2) = [0.484 +/- 9.62e-4]
+  min D lower bound = 0.92186215994297526776790618896484375000
+  Z(S/2) in [-1.057420, -0.942770]   Z'(S/2) in [-1.865501, -1.635332]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.057095, 3.945236]  (using Z(S/2) = -1 exactly: [3.270664, 3.731001] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.8 s)
+eps in [[0.00062086092715231788079470198675496688741 +/- 2.19e-42], [0.00082781456953642384105960264900662251656 +/- 8.58e-43]]
+  sigma* in [-1.37 +/- 5.23e-3]  G'(I) = [1e+0 +/- 0.479]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.69e-3]   s1(pi/2) = [0.48 +/- 4.98e-3]
+  min D lower bound = 0.92169873247621580958366394042968750000
+  Z(S/2) in [-1.057494, -0.942696]   Z'(S/2) in [-1.865642, -1.635176]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.056493, 3.945811]  (using Z(S/2) = -1 exactly: [3.270353, 3.731283] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.4 s)
+eps in [[0.00082781456953642384105960264900662251655 +/- 3.41e-42], [0.0010347682119205298013245033112582781457 +/- 2.51e-42]]
+  sigma* in [-1.37 +/- 5.22e-3]  G'(I) = [1e+0 +/- 0.479]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.65e-3]   s1(pi/2) = [0.48 +/- 5.00e-3]
+  min D lower bound = 0.92153525265166535973548889160156250000
+  Z(S/2) in [-1.057568, -0.942623]   Z'(S/2) in [-1.865783, -1.635021]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.055892, 3.946385]  (using Z(S/2) = -1 exactly: [3.270042, 3.731565] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.2 s)
+eps in [[0.0010347682119205298013245033112582781457 +/- 1.40e-41], [0.0012417218543046357615894039735099337748 +/- 3.59e-41]]
+  sigma* in [-1.37 +/- 5.21e-3]  G'(I) = [1e+0 +/- 0.480]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.61e-3]   s1(pi/2) = [0.48 +/- 5.01e-3]
+  min D lower bound = 0.92137119197286665439605712890625000000
+  Z(S/2) in [-1.057643, -0.942549]   Z'(S/2) in [-1.865924, -1.634865]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.055288, 3.946963]  (using Z(S/2) = -1 exactly: [3.269729, 3.731849] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (10.0 s)
+eps in [[0.0012417218543046357615894039735099337748 +/- 2.44e-41], [0.0014486754966887417218543046357615894040 +/- 2.59e-41]]
+  sigma* in [-1.37 +/- 5.21e-3]  G'(I) = [1e+0 +/- 0.480]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.57e-3]   s1(pi/2) = [0.48 +/- 5.02e-3]
+  min D lower bound = 0.92120698897633701562881469726562500000
+  Z(S/2) in [-1.057717, -0.942476]   Z'(S/2) in [-1.866066, -1.634708]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.054683, 3.947541]  (using Z(S/2) = -1 exactly: [3.269416, 3.732133] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.4 s)
+eps in [[0.0014486754966887417218543046357615894040 +/- 3.73e-41], [0.0016556291390728476821192052980132450331 +/- 1.83e-41]]
+  sigma* in [-1.37 +/- 5.20e-3]  G'(I) = [1e+0 +/- 0.481]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.53e-3]   s1(pi/2) = [0.48 +/- 5.04e-3]
+  min D lower bound = 0.92104237130843102931976318359375000000
+  Z(S/2) in [-1.057792, -0.942402]   Z'(S/2) in [-1.866209, -1.634551]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.054076, 3.948122]  (using Z(S/2) = -1 exactly: [3.269102, 3.732418] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.3 s)
+eps in [[0.0016556291390728476821192052980132450331 +/- 6.81e-42], [0.0018625827814569536423841059602649006623 +/- 4.34e-41]]
+  sigma* in [-1.37 +/- 5.20e-3]  G'(I) = [1e+0 +/- 0.482]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.49e-3]   s1(pi/2) = [0.48 +/- 5.05e-3]
+  min D lower bound = 0.92087773265666328370571136474609375000
+  Z(S/2) in [-1.057867, -0.942328]   Z'(S/2) in [-1.866352, -1.634394]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.053469, 3.948702]  (using Z(S/2) = -1 exactly: [3.268788, 3.732703] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.2 s)
+eps in [[0.0018625827814569536423841059602649006622 +/- 4.52e-41], [0.0020695364238410596026490066225165562914 +/- 5.02e-42]]
+  sigma* in [-1.37 +/- 5.19e-3]  G'(I) = [1e+0 +/- 0.482]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.45e-3]   s1(pi/2) = [0.48 +/- 5.07e-3]
+  min D lower bound = 0.92071259010117501020431518554687500000
+  Z(S/2) in [-1.057942, -0.942253]   Z'(S/2) in [-1.866495, -1.634237]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.052859, 3.949286]  (using Z(S/2) = -1 exactly: [3.268473, 3.732990] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.2 s)
+eps in [[0.0020695364238410596026490066225165562914 +/- 2.80e-41], [0.0022764900662251655629139072847682119205 +/- 3.91e-41]]
+  sigma* in [-1.37 +/- 5.19e-3]  G'(I) = [1e+0 +/- 0.483]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.41e-3]   s1(pi/2) = [0.48 +/- 5.08e-3]
+  min D lower bound = 0.92054723054752685129642486572265625000
+  Z(S/2) in [-1.058017, -0.942179]   Z'(S/2) in [-1.866639, -1.634079]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.052249, 3.949871]  (using Z(S/2) = -1 exactly: [3.268158, 3.733277] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.2 s)
+eps in [[0.0022764900662251655629139072847682119205 +/- 1.62e-41], [0.0024834437086092715231788079470198675497 +/- 2.84e-41]]
+  sigma* in [-1.37 +/- 5.18e-3]  G'(I) = [1e+0 +/- 0.483]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.37e-3]   s1(pi/2) = [0.48 +/- 5.10e-3]
+  min D lower bound = 0.92038175606285221874713897705078125000
+  Z(S/2) in [-1.058092, -0.942104]   Z'(S/2) in [-1.866782, -1.633921]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.051638, 3.950455]  (using Z(S/2) = -1 exactly: [3.267842, 3.733565] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.1 s)
+eps in [[0.0024834437086092715231788079470198675496 +/- 4.88e-41], [0.0026903973509933774834437086092715231788 +/- 1.58e-41]]
+  sigma* in [-1.37 +/- 5.17e-3]  G'(I) = [1e+0 +/- 0.484]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.33e-3]   s1(pi/2) = [0.48 +/- 5.11e-3]
+  min D lower bound = 0.92021588902571238577365875244140625000
+  Z(S/2) in [-1.058168, -0.942029]   Z'(S/2) in [-1.866927, -1.633763]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.051026, 3.951043]  (using Z(S/2) = -1 exactly: [3.267525, 3.733853] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (8.9 s)
+eps in [[0.0026903973509933774834437086092715231788 +/- 7.19e-42], [0.0028973509933774834437086092715231788079 +/- 4.84e-41]]
+  sigma* in [-1.37 +/- 5.17e-3]  G'(I) = [1e+0 +/- 0.485]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.29e-3]   s1(pi/2) = [0.48 +/- 5.12e-3]
+  min D lower bound = 0.92004981913487426936626434326171875000
+  Z(S/2) in [-1.058243, -0.941954]   Z'(S/2) in [-1.867071, -1.633604]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.050412, 3.951631]  (using Z(S/2) = -1 exactly: [3.267208, 3.734143] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (8.9 s)
+eps in [[0.0028973509933774834437086092715231788079 +/- 2.55e-41], [0.0031043046357615894039735099337748344371 +/- 7.53e-42]]
+  sigma* in [-1.37 +/- 5.16e-3]  G'(I) = [1e+0 +/- 0.485]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.25e-3]   s1(pi/2) = [0.48 +/- 5.14e-3]
+  min D lower bound = 0.91988338503870181739330291748046875000
+  Z(S/2) in [-1.058319, -0.941879]   Z'(S/2) in [-1.867216, -1.633445]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.049797, 3.952221]  (using Z(S/2) = -1 exactly: [3.266891, 3.734433] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (8.9 s)
+eps in [[0.0031043046357615894039735099337748344371 +/- 3.05e-41], [0.0033112582781456953642384105960264900662 +/- 3.66e-41]]
+  sigma* in [-1.37 +/- 5.16e-3]  G'(I) = [1e+0 +/- 0.486]  (I = m +/- 0.02)
+  S/4 (scaled quarter period) = [0.93 +/- 4.21e-3]   s1(pi/2) = [0.48 +/- 5.15e-3]
+  min D lower bound = 0.91971652655047364532947540283203125000
+  Z(S/2) in [-1.058395, -0.941804]   Z'(S/2) in [-1.867362, -1.633286]
+  => z_t(T)/sqrt(q) = 2 Z Z' in [3.049178, 3.952814]  (using Z(S/2) = -1 exactly: [3.266571, 3.734724] )
+   sigma<0 (theta0<pi/4)                    True
+   c2(0)>0 (theta0>0)                       True
+   D>0 on [0,pi]                            True
+   c1>0 on [0,pi/2] (0<r<pi)                True
+   c2>0 on [0,pi/2] (0<theta<pi/2)          True
+   s1(pi/2)>0 (rmax>pi/2)                   True
+   c2(pi/2)>0                               True
+   Z(S/2) contains -1 (consistency)         True
+  CERTIFIED  (9.1 s)
+ALL q >= 302 CERTIFIED
+uv run -q --python 3.12 --with python-flint python check_tail.py 302 16  141.30s user 0.45s system 95% cpu 2:28.19 total

@@ -1,0 +1,332 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\newcommand{\Sph}{\mathbb S}
+\newcommand{\R}{\mathbb R}
+\title[Conditional first-eigenvalue result for Carlotto--Schulz hypersurfaces]{A computer-assisted proof of $\lambda_1=2q-1$ for Carlotto--Schulz hypersurfaces for all $q\ge2$, conditional on H1 (Perdomo's criterion) and H2 (profile identification)}
+\author[Yi Yu]{Yi Yu, New York University}
+\date{6 December 2026}
+\subjclass[2020]{Primary 53C42; Secondary 58C40, 65G20, 34L15}
+\keywords{Yau's first eigenvalue conjecture, minimal hypersurfaces, Carlotto--Schulz hypertori, Hill's equation, validated numerics, interval arithmetic}
+
+\begin{document}
+
+\begin{abstract}
+For every integer $q\ge2$, the Carlotto--Schulz family of embedded minimal hypersurfaces $M_q\cong\Sph^{q-1}\times\Sph^{q-1}\times\Sph^1$ in $\Sph^{2q}$ satisfies Yau's first-eigenvalue conjecture, $\lambda_1(M_q)=2q-1$, under two hypotheses. \textup{(H1)} Perdomo's criterion (arXiv:2508.09104, Theorem~5.1) applies, so the positive sign of $z'(T)$ for the specified scalar ODE implies the eigenvalue equality. \textup{(H2)} The member $M_q$ is represented by the locally unique normalized profile in the verified shooting interval. We certify the profiles and the sign by interval Newton and rigorous Taylor integration. The finite computation covers $2\le q\le301$. Rescaling by $\varepsilon=1/q$ gives a regular system at $\varepsilon=0$ and a uniform certificate for $q\ge302$, with $z'(T)\ge3.26\sqrt q$. An independent checker in different coordinates gives $z'(T)\ge3.452335\sqrt q$ on this latter range.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Yau's conjecture on the first eigenvalue \cite{Yau} asserts that a closed connected embedded minimal hypersurface $M^N\subset\Sph^{N+1}$ satisfies $\lambda_1(M)=N$, where $\lambda_1$ is the first positive eigenvalue of $-\Delta$. The coordinate functions give $\lambda_1\le N$. Choi and Wang proved $\lambda_1\ge N/2$ \cite{ChoiWang}. Brendle gives a proof of the strict bound $\lambda_1>1$ in $\Sph^3$ \cite[Theorem~5.1]{Brendle}. Duncan, Sire and Spruck give an explicit positive improvement over $N/2$ in terms of $N$ and an upper bound for the norm of the second fundamental form $A$ \cite{DSS}. J.~Yu improves that estimate \cite{JYu}. Zhao gives a bound in terms of the maximum and minimum of $|A|$, including $\lambda_1>(1/2+\kappa_{\mathrm Z})N$ for constant $|A|$ and an absolute constant $\kappa_{\mathrm Z}>0$ \cite{ZhaoAll}. In $\Sph^3$, Zhao's journal article gives a curvature-dependent improvement, and the arXiv version states a genus-dependent improvement \cite{Zhao3}.
+
+Tang and Yan proved equality for all closed minimal isoparametric hypersurfaces, extending earlier results for homogeneous and cubic isoparametric examples \cite{MOU,Solomon,TangYan}. In particular, Chang's classification implies equality for closed embedded minimal hypersurfaces of constant scalar curvature in $\Sph^4$ \cite{Chang,TangYan}. In $\Sph^3$, Choe and Soret proved equality for the embedded Lawson surfaces $\xi_{m,k}$ and the Karcher--Pinkall--Sterling surfaces. Saavedra and Castrill\'on V\'asquez give a separate symmetry approach for even $m,k$ conditional on a nodal-set argument \cite{ChoeSoret,SaavedraCV}. The general conjecture is still treated as open in the literature \cite{P2,DSS}. Zeng's unrefereed preprint proposes a proof in full generality \cite{Zeng}.
+
+Carlotto and Schulz constructed a minimal embedding of $\Sph^{q-1}\times\Sph^{q-1}\times\Sph^1$ in $\Sph^{2q}$ invariant under $\mathrm O(q)\times\mathrm O(q)$ for every integer $q\ge2$ \cite{CS}. Perdomo reduced the eigenvalue equality to the sign of $z'(T)$ \cite{P1}. In Part~II he checked that sign numerically for $2\le q\le260$ without error bounds \cite{P2}. The finite computation here certifies $2\le q\le301$ separately. The new step is a rescaling and a single parameter-uniform computation that covers every remaining integer $q$.
+
+\begin{theorem}\label{thm:main}
+For each integer $q\ge2$, let $M_q\subset\Sph^{2q}$ be a Carlotto--Schulz hypersurface with a normalized profile as in Section~\ref{sec:profile}. Assume the following.
+\begin{enumerate}
+\item[\textup{(H1)}] Perdomo's criterion (arXiv:2508.09104, Theorem~5.1 \cite{P1}) applies to this profile: $z'(T)>0$ for the solution of \eqref{eq:z} implies $\lambda_1(M_q)=2q-1$.
+\item[\textup{(H2)}] The profile of $M_q$ is the locally unique normalized profile in the verified shooting interval $I_q$. For $2\le q\le301$, use $I_q=[m_q-10^{-4},m_q+10^{-4}]$ in the $\theta_0$ coordinate of Section~\ref{sec:validated}. For $q\ge302$, use the common interval $I_q=[-1.38,-1.36]$ in the $\sigma$ coordinate of Section~\ref{sec:tail-computation}.
+\end{enumerate}
+Then the family satisfies Yau's first-eigenvalue conjecture for every $q\ge2$:
+\[
+\lambda_1(M_q)=2q-1 .
+\]
+There is a certified profile in $I_q$ for every such $q$. For $q=2$ this gives an embedded minimal hypertorus $T^3\subset\Sph^4$ with $\lambda_1=3$.
+\end{theorem}
+
+Section~\ref{sec:profile} gives the geometric checks and Section~\ref{sec:reduction} gives the scalar equation and its half-period identity. Sections~\ref{sec:validated}--\ref{sec:tail-computation} give the finite and uniform certificates.
+
+\section{The profile system and the Carlotto--Schulz hypersurfaces}\label{sec:profile}
+
+We use the notation of \cite{CS,P1}, with $q$ in place of Perdomo's $n$. Write $\R^{2q+1}=\R^q\times\R^q\times\R$ and, for $y,z\in\Sph^{q-1}$,
+\[
+X(y,z,t)=\bigl(\sin r(t)\cos\theta(t)\,y,\ \sin r(t)\sin\theta(t)\,z,\ \cos r(t)\bigr).
+\]
+The profile curve $\gamma=(\sin r\cos\theta,\sin r\sin\theta,\cos r)$ lies in the orbit space $\{(r,\theta)\in(0,\pi)\times(0,\pi/2)\}$ with metric $dr^2+\sin^2 r\,d\theta^2$. Parametrised by arc length, it satisfies, for an angle function $\alpha$,
+\begin{equation}\label{eq:ode}
+r'=\cos\alpha,\qquad \theta'=\frac{\sin\alpha}{\sin r},\qquad
+\alpha'=D(r,\theta,\alpha):=\frac{(2q-2)\cos\alpha\cot(2\theta)}{\sin r}-(2q-1)\cot r\,\sin\alpha,
+\end{equation}
+and $X$ is minimal if and only if \eqref{eq:ode} holds \cite[Section~2]{CS}, \cite[Section~2]{P1}; this is the Hsiang--Lawson reduction \cite{HL}.
+
+\begin{theorem}[Carlotto--Schulz {\cite[Section~3, proof of Thm.~1.1]{CS}}, as stated in {\cite[Thm.~2.1]{P1}}]\label{thm:CS}
+For every $q\ge2$ there are $r_0\in(0,\pi/2)$ and $s^*>0$ such that the solution of \eqref{eq:ode} with $(r,\theta,\alpha)(0)=(r_0,\pi/4,-\pi/2)$ satisfies $r(s^*)=\pi/2$, $\alpha(s^*)=0$, $\theta(s^*)>0$, and on $[0,s^*]$ the function $\theta$ is strictly decreasing while $r$ and $\alpha$ are strictly increasing.
+\end{theorem}
+
+Carlotto and Schulz obtain $r_0$ by a connectedness argument. We call a solution with these properties a \emph{CS profile}. The normalization used below sets $t=0$ at the minimum of $\theta$ and takes $r$ increasing on the next quarter arc.
+
+\subsection*{Symmetries.} A direct substitution in \eqref{eq:ode} shows that, if $(r,\theta,\alpha)$ is a solution, so are
+\begin{align*}
+S_2:&\quad t\mapsto\bigl(\pi-r(-t),\ \theta(-t),\ -\alpha(-t)\bigr),\\
+S_1^{t_*}:&\quad t\mapsto\bigl(r(2t_*-t),\ \tfrac\pi2-\theta(2t_*-t),\ \pi-\alpha(2t_*-t)\bigr)\qquad(t_*\in\R).
+\end{align*}
+A solution through $(r,\theta,\alpha)=(\pi/2,\theta_0,0)$ at $t=0$ is therefore $S_2$-invariant, and a solution through a point with $\theta=\pi/4$, $\alpha=\pi/2$ at $t=t_*$ is $S_1^{t_*}$-invariant (uniqueness for \eqref{eq:ode}).
+
+\subsection*{Shooting in \texorpdfstring{$\alpha$}{alpha}.} We translate time as in \cite[Remark~2.3]{P1}, so that $t=0$ is the point $(\pi/2,\theta_0,0)$. As long as $D>0$, $\alpha$ is strictly increasing and can be used as the independent variable:
+\begin{equation}\label{eq:alpha}
+\frac{dr}{d\alpha}=\frac{\cos\alpha}{D},\quad \frac{d\theta}{d\alpha}=\frac{\sin\alpha}{D\sin r},\quad \frac{dt}{d\alpha}=\frac1D,\qquad (r,\theta,t)\big|_{\alpha=0}=(\tfrac\pi2,\theta_0,0).
+\end{equation}
+The shooting function is
+\[
+\mathcal G(\theta_0):=\theta\big|_{\alpha=\pi/2}-\frac\pi4 ,
+\]
+defined whenever $D>0$ along the solution of \eqref{eq:alpha} for $\alpha\in[0,\pi/2]$.
+
+\begin{lemma}\label{lem:profile}
+Let $\theta_0^*$ be a zero of $\mathcal G$ and suppose that, along the corresponding solution on $\alpha\in[0,\pi/2]$,
+\begin{enumerate}
+\item[(a)] $D>0$;
+\item[(b)] $0<\theta_0^*<\pi/4$;
+\item[(c)] $r_{\max}:=r|_{\alpha=\pi/2}\in(\pi/2,\pi)$.
+\end{enumerate}
+Let $T/4:=t|_{\alpha=\pi/2}$. Then the solution of \eqref{eq:ode} through $(\pi/2,\theta_0^*,0)$ is a CS profile after the shift $t\mapsto t-T/4$, with $r_0=\pi-r_{\max}$ and $s^*=T/4$; $r,\theta$ are $T$-periodic, $\alpha(t+T)=\alpha(t)+2\pi$, $r(t+T/2)=\pi-r(t)$, $\theta(t+T/2)=\pi/2-\theta(t)$; and $\gamma|_{[0,T)}$ is a simple closed regular curve in the open orbit space. Consequently $X$ is a minimal embedding of $\Sph^{q-1}\times\Sph^{q-1}\times\Sph^1$.
+\end{lemma}
+
+\begin{proof}
+By (a), on $[0,T/4]$ we have $\alpha'>0$, $\alpha$ runs from $0$ to $\pi/2$, $r'=\cos\alpha>0$ on $[0,T/4)$ and $\theta'=\sin\alpha/\sin r>0$ on $(0,T/4]$. Hence $r$ increases strictly from $\pi/2$ to $r_{\max}$ and $\theta$ strictly from $\theta_0^*$ to $\pi/4$; by (b), (c) the arc stays in the open orbit space. At $t=T/4$ the solution passes through $(r_{\max},\pi/4,\pi/2)$, so it is $S_1^{T/4}$-invariant, and it is $S_2$-invariant. Composing the two reflections gives $r(t+T/2)=\pi-r(t)$, $\theta(t+T/2)=\pi/2-\theta(t)$, $\alpha(t+T/2)=\alpha(t)+\pi$, hence the periodicity statements. By $S_2$, on $[-T/4,0]$ we have $(r,\theta,\alpha)(t)=(\pi-r,\theta,-\alpha)(-t)$, so $r$ and $\alpha$ increase strictly, $\theta$ decreases strictly, and $(r,\theta,\alpha)(-T/4)=(\pi-r_{\max},\pi/4,-\pi/2)$: this is Theorem~\ref{thm:CS} after the shift.
+
+Embeddedness: the four arcs $\gamma([kT/4,(k+1)T/4])$, $k=0,1,2,3$, are images of the first arc under the reflections $(r,\theta)\mapsto(r,\pi/2-\theta)$ and $(r,\theta)\mapsto(\pi-r,\theta)$ of the orbit space. Each arc is injective (both coordinates are monotone and one strictly), and the $k$-th arc lies in the closed quadrant $\{\pm(r-\pi/2)\ge0,\ \pm(\theta-\pi/4)\ge0\}$ with the signs $(+,-),(+,+),(-,+),(-,-)$. The first arc meets $\{r=\pi/2\}$ only at $t=0$ and $\{\theta=\pi/4\}$ only at $t=T/4$, so two arcs can meet only at the four points $(\pi/2,\theta_0^*)$, $(r_{\max},\pi/4)$, $(\pi/2,\pi/2-\theta_0^*)$, $(\pi-r_{\max},\pi/4)$, which are distinct by (b), (c). Thus $\gamma$ is simple on $[0,T)$; it is regular (unit speed). Since $\sin r\cos\theta>0$ and $\sin r\sin\theta>0$ along $\gamma$, the map $(y,z,t)\mapsto X(y,z,t)$ is injective on $\Sph^{q-1}\times\Sph^{q-1}\times(\R/T\mathbb Z)$ and an immersion, hence an embedding.
+\end{proof}
+
+\section{Perdomo's reduction}\label{sec:reduction}
+
+Let $E=\sin^2 r\cos^2\theta$, $G=\sin^2r\sin^2\theta$, so that $EG=\tfrac14\sin^4r\,\sin^2(2\theta)$ and the induced metric is $dt^2+E\,g_{\Sph^{q-1}}+G\,g_{\Sph^{q-1}}$. Put
+\[
+a(t):=\frac{q-1}{2}\bigl(\log EG\bigr)'=2(q-1)\Bigl(\cot r\cos\alpha+\frac{\cot(2\theta)\sin\alpha}{\sin r}\Bigr).
+\]
+
+\begin{theorem}[Perdomo {\cite[Thm.~5.1]{P1}}]\label{thm:P}
+Let $X$ be the hypersurface given by a CS profile, with time translated so that $t=0$ is the point where $\theta$ is minimal, and let $z$ solve
+\begin{equation}\label{eq:z}
+z''+a(t)z'+(2q-1)z=0,\qquad z(0)=1,\ z'(0)=0.
+\end{equation}
+If $z'(T)>0$, then the first nonzero eigenvalue of $-\Delta$ on $X$ is $2q-1$. (Perdomo states the equivalence; we use only this direction.)
+\end{theorem}
+
+Perdomo separates the two spherical harmonic variables and uses the positive coordinate factors $\gamma_1=\sin r\cos\theta$ and $\gamma_2=\sin r\sin\theta$ to bound the nonconstant harmonic sectors from below by $2q-1$. In the sector of functions of $t$ alone, the Liouville substitution gives a Hill equation. The coordinate function $\gamma_3=\cos r$ has exactly two zeros in one period, so $2q-1$ is the second or third periodic eigenvalue by oscillation theory. The sign of $z'(T)$ distinguishes the lower eigenvalue via the Hill discriminant \cite[Theorem~5.1]{P1}, \cite{MW}. Lemma~\ref{lem:profile} gives the required CS properties and symmetries. The first two coordinate factors are positive in the open orbit space, and $\gamma_3$ vanishes only at $t=0$ and $t=T/2$ in $[0,T)$.
+
+\begin{lemma}[half-period formula]\label{lem:half}
+Under the conclusions of Lemma~\ref{lem:profile}, let $u$ be the solution of \eqref{eq:z}. Then $u(T/2)=-1$ and
+\[
+u'(T)=2\,u(T/2)\,u'(T/2)=-2\,u'(T/2).
+\]
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:profile}, $EG$ is even and $T/2$-periodic, so $a$ is odd and $T$-periodic and $a(T-t)=-a(t)$. Let $\Phi(t)=\left(\begin{smallmatrix}u&v\\u'&v'\end{smallmatrix}\right)$ be the fundamental matrix of \eqref{eq:z} with $\Phi(0)=I$, and $R=\mathrm{diag}(1,-1)$. Reversibility about $T/2$ means that $R\Phi(T-t)$ is again a solution matrix, so $R\Phi(T-t)=\Phi(t)Q$ for a constant matrix $Q$. Evaluating at $t=T/2$ and $t=0$ gives $\Phi(T)=R\,\Phi(T/2)^{-1}R\,\Phi(T/2)$. Its $(2,1)$ entry is $u'(T)=2u(T/2)u'(T/2)/W(T/2)$, where $W=\det\Phi=\exp(-\int_0^t a)=(EG(0)/EG(t))^{(q-1)/2}$, and $W(T/2)=1$ because $EG(T/2)=EG(0)$. Finally $\gamma_3=\cos r$ solves the differential equation in \eqref{eq:z} (it is an eigenfunction with eigenvalue $2q-1$ \cite[Lemma~4.2]{P1}), with $\gamma_3(0)=0$, $\gamma_3'(0)=-\sin r(0)\cos\alpha(0)=-1$, so $v=-\cos r$. At $T/2$ we have $v=-\cos(\pi/2)=0$ and $v'=\sin r\cos\alpha=\cos\pi=-1$, so $1=W(T/2)=u(T/2)v'(T/2)-u'(T/2)v(T/2)=-u(T/2)$.
+\end{proof}
+
+The finite-range computation evaluates $2u(T/2)u'(T/2)/W(T/2)$ from enclosures, with $-1\in u(T/2)$ and $1\in W(T/2)$ understood as consistency checks on the respective interval outputs. For $q=2$, the archived full-period integration gives a compatible enclosure for $u'(T)$. The uniform computation for $q\ge302$ uses the exact identity $u'(T)=-2u'(T/2)$.
+
+\section{Finite-range certificate for \texorpdfstring{$2\le q\le301$}{2 <= q <= 301}}\label{sec:validated}
+
+The finite-range checker \texttt{check\_q.py} uses Arb ball arithmetic \cite{Arb} through python-flint at $256$ bits. Ball operations enclose the exact result for inputs throughout the input balls, including rounding.
+
+We integrate, with $\alpha$ as independent variable, the state $y=(r,\theta,t,z,w)$, $w=dz/dt$:
+\[
+\frac{dz}{d\alpha}=\frac wD,\qquad \frac{dw}{d\alpha}=-\frac{a\,w+(2q-1)z}{D},
+\]
+together with \eqref{eq:alpha}, from $\alpha=0$ to $\pi/2$ and on to $\pi$ (that is, $t=T/2$; $D>0$ is again verified on $[\pi/2,\pi]$). For the derivative of $\mathcal G$ we integrate instead the variational system for $(\partial r/\partial\theta_0,\partial\theta/\partial\theta_0)$, starting from $(0,1)$.
+
+\subsection*{One step.} Let $y_0$ be a box (a vector of balls) enclosing the state at $\alpha=\alpha_0$, and let $\ell>0$ (a ball, for the final step to $\pi/2$ or $\pi$). The step from $\alpha_0$ to $\alpha_0+\ell$ consists of three parts.
+\begin{enumerate}
+\item \emph{A priori enclosure.} Find a box $\mathcal B$ with $y_0+[0,\ell]\,\mathcal F\subset\operatorname{int}\mathcal B$, where $\mathcal F$ is a ball enclosure of $f(\mathcal B,[\alpha_0,\alpha_0+\ell])$ and $f$ is the right-hand side. By the standard argument (Picard--Lindel\"of; cf.\ \cite{Lohner,NJC}), every solution starting in $y_0$ exists on $[\alpha_0,\alpha_0+\ell]$ and stays in $\mathcal B$. At a first exit after an elapsed time $\tau\le \ell$ one would have $y(\alpha_0+\tau)\in y_0+[0,\ell]\mathcal F\subset\operatorname{int}\mathcal B$. All denominators ($\sin r$, $\sin2\theta$, $D$) are nonzero on $\mathcal B$, since otherwise the ball evaluation of $f$ fails.
+\item \emph{Taylor coefficients.} The coefficients $\beta_0,\dots,\beta_N$ ($N=30$) of the solution at $\alpha_0$ are computed by $N$ Picard iterations $Y\mapsto y_0+\int f(Y,\alpha_0+s)\,ds$ on power series truncated at order $N$. The $k$-th iterate agrees with the Taylor polynomial of the solution up to order $k$, and each coefficient is a fixed composition of arithmetic operations and elementary functions of $y_0$ and $\alpha_0$; evaluated on balls it encloses the coefficient for every initial point in $y_0$.
+\item \emph{Remainder.} The same recursion started from the box $\mathcal B$ (with $\alpha\in[\alpha_0,\alpha_0+\ell]$) gives an enclosure $\beta_{N+1}(\mathcal B)$ of the order-$(N+1)$ coefficient of every solution through every point of $\mathcal B$. By Taylor's theorem with Lagrange remainder, applied to each component, $y(\alpha_0+\ell)\in\sum_{k\le N}\beta_k \ell^k+\beta_{N+1}(\mathcal B)\,\ell^{N+1}$. Steps are accepted only if the remainder is below $10^{-40}$.
+\end{enumerate}
+On every accepted step we also evaluate $D$ on $\mathcal B\times[\alpha_0,\alpha_0+\ell]$ and require its lower bound to be positive. Since $\mathcal B$ contains the solution on the whole step, this proves hypothesis (a) of Lemma~\ref{lem:profile} on $[0,\pi/2]$ and justifies the change of variable on $[0,\pi]$. The ranges of $r$ and $\theta$ over all boxes are checked to lie in $(0,\pi)$ and $(0,\pi/2)$.
+
+\subsection*{Wrapping.} We propagate boxes directly. The initial boxes for the $z$-computation have radii below $10^{-30}$, and the final enclosures of $u'(T)$ in this range have internal ball radii below $3\cdot10^{-29}$.
+
+\subsection*{The shooting parameter.} A floating-point shoot and a secant iteration on ball midpoints propose a center $m_q$. Let $I_q=[m_q-10^{-4},m_q+10^{-4}]$ (radius rounded outward in the code). The point-initial-value run encloses $\mathcal G(m_q)$ and the variational run encloses $\mathcal G'(I_q)$ throughout $I_q$. The checker requires $\mathcal G'(I_q)>0$ and
+\[
+\mathcal N(I_q)=m_q-\frac{\mathcal G(m_q)}{\mathcal G'(I_q)}\subset\operatorname{int}I_q .
+\]
+By interval Newton \cite{Moore}, $\mathcal G$ has exactly one zero $\theta_0^*$ in $I_q$, and $\theta_0^*\in\mathcal N(I_q)$. Smooth dependence holds on the integration domain, with $D>0$ verified on the variational tubes. The $z$-computation starts with the whole ball $\theta_0\in\mathcal N(I_q)$, checks that its closing residual encloses $0$, and verifies the remaining conditions of Lemma~\ref{lem:profile}.
+
+\subsection*{Finite-range outputs.}
+The archived logs and \texttt{certified.csv} in \texttt{results/} cover each integer $2\le q\le301$. The printed interval radii include the decimal rounding of the displayed midpoints. The smallest value of $u'(T)$ in this range occurs at $q=2$ and exceeds $5.8$. The $q=2$ half-period and full-period runs both give $u'(T)\simeq5.81878641508533902365$, with internal radii below $10^{-30}$ and $3\cdot10^{-29}$, respectively. At $q=301$, the archived enclosure places $u'(T)$ at approximately $60.73252361523487$. Table~\ref{tab:sel} gives selected outputs.
+
+\begin{table}[ht]
+\centering
+\input{table_selected.tex}
+\caption{Selected finite-range outputs. The values of $\theta_0^*$, $r_0$ and $u'(T)$ are displayed to twelve decimal places. The last column gives certified lower bounds for $\alpha'$ on the first quarter period.}\label{tab:sel}
+\end{table}
+
+Perdomo's Table~2 \cite{P2} reports $z_1'(5T/4)$ with initial data at $T/4$, which is $z'(T)$ in our time coordinate. The signs agree. The entries labeled $n=10,20,50$ lie within $1.4\cdot10^{-4}$ of the certified values at $q=11,21,51$, respectively, suggesting an off-by-one row shift. The entries labeled $n=150,200$ match no integer $q$ to the displayed precision. The nearest finite-range values, at $q=164,243$, differ by more than $2\cdot10^{-4}$, and the bound in Section~\ref{sec:tail-computation} excludes $q\ge302$. Those two entries also depart from the $\sqrt q$ growth seen in the other large-$q$ rows. Dividing by $\sqrt n$ gives about $3.66$ and $3.86$, whereas the certified values at $q=150,200$ both give about $3.50$ after normalization.
+
+\section{Rescaling at large \texorpdfstring{$q$}{q}}\label{sec:rescaling}
+
+Set $\varepsilon=1/q$, $\delta=\sqrt{\varepsilon}$ and write
+\[
+ t=\delta s,\qquad r=\frac{\pi}{2}+\delta x,\qquad
+ \theta=\frac{\pi}{4}+\delta y,\qquad Z(s)=z(\delta s),\qquad w=Z_s.
+\]
+Use $C=\cos\alpha$, $B=\sin\alpha$, $k=2-2\varepsilon$ and $m=2-\varepsilon$. Introduce
+\[
+ c_1=\cos(\delta x),\quad s_1=\frac{\sin(\delta x)}{\delta},
+ \qquad c_2=\cos(2\delta y),\quad s_2=\frac{\sin(2\delta y)}{\delta}.
+\]
+Then $x_s=C$, $y_s=B/c_1$, $\sin r=c_1$, $\cot r=-\delta s_1/c_1$ and $\cot(2\theta)=-\delta s_2/c_2$. Since $\delta^2(2q-2)=k$ and $\delta^2(2q-1)=m$, equations \eqref{eq:ode} and \eqref{eq:z} give
+\begin{align}
+ (c_{1,s},s_{1,s})&=(-\varepsilon s_1C,c_1C),\nonumber\\
+ (c_{2,s},s_{2,s})&=(-2\varepsilon s_2 B/c_1,2c_2 B/c_1),\nonumber\\
+ K:=\alpha_s=\delta D&=-\frac{k C s_2}{c_1 c_2}+\frac{m B s_1}{c_1},\label{eq:scaled}\\
+ Z_s&=w,\qquad w_s=k\left(\frac{s_1 C}{c_1}+\frac{s_2 B}{c_1 c_2}\right)w-mZ.\nonumber
+\end{align}
+In the scalar equation the coefficient of $w$ is $-\delta a$, by the chain rule. At $s=0$ the initial data are
+\[
+(c_1,s_1,c_2,s_2,\alpha,Z,w)
+  =(1,0,\sqrt{1-\varepsilon\sigma^2},\sigma,0,1,0),
+\qquad \sigma=\frac{\sin(2(\theta_0-\pi/4))}{\delta}.
+\]
+For $\varepsilon>0$, differentiating $c_i^2+\varepsilon s_i^2$ in \eqref{eq:scaled} gives zero for both $i=1,2$. These first integrals equal one. Where $c_1,c_2>0$, the principal angles of $(c_i,\delta s_i)$ recover $\delta x$ and $2\delta y$ in $(-\pi/2,\pi/2)$. Differentiating these angles gives $x_s=C$, $y_s=B/c_1$, so the recovered solution satisfies the original equations in the open orbit space.
+
+The right-hand side of \eqref{eq:scaled} is rational in the rescaled dependent variables, $\varepsilon$, $C$ and $B$. Its denominators are products of $c_1$ and $c_2$. The initial square root is smooth wherever $1-\varepsilon\sigma^2>0$, including a neighborhood of $\varepsilon=0$ for bounded $\sigma$. At $\varepsilon=0$, $c_1=c_2=1$, $s_1=x$ and $s_2=2y$, with $K=2xB-4yC$. This gives a smooth limiting ODE. In angular time, each $s$-derivative of the state is divided by $K$, and $ds/d\alpha=1/K$. This additional change of variable is regular on the tubes where $K>0$, including those covering $\varepsilon=0$.
+
+Define the scaled shooting function $F(\sigma;\varepsilon)=s_2|_{\alpha=\pi/2}$. In the positive-cosine chart its zero is precisely the desired end angle $\theta=\pi/4$. The conditions for Lemma~\ref{lem:profile} are obtained from $\sigma<0$, $c_1,c_2>0$, $s_1|_{\alpha=\pi/2}>0$, and $K>0$. Write $S=T/\delta$ for the period in $s$. For each physical parameter $\varepsilon=1/q$ the derivative scales as
+\begin{equation}\label{eq:readout}
+ \frac{z'(T)}{\sqrt q}=w(S)=-2w(S/2),
+\end{equation}
+where the last identity is Lemma~\ref{lem:half}.
+
+\section{Uniform certificate for \texorpdfstring{$q\ge302$}{q >= 302}}\label{sec:tail-computation}
+
+\subsection*{Interval Newton and half-period integration.}
+The input to \texttt{anc/check\_tail.py} is the cutoff $302$ and the number of parameter pieces $16$. For $j=0,\ldots,15$, an Arb ball $E_j$ encloses the interval with rational endpoints $j/(16\cdot302)$ and $(j+1)/(16\cdot302)$. The code rounds the endpoints outward before taking their hull, so the boxes cover $[0,1/302]$. The endpoint $\varepsilon=0$ is included only as a limit point. On each piece a floating-point shoot proposes a center $m_j$. In the following, $I_j$ is the ball of radius $0.02$ about $m_j$, with the radius rounded outward. These are auxiliary intervals for interval Newton. The common shooting interval $I_q$ in \textup{(H2)} is verified below.
+
+The checker encloses $F(m_j;E_j)$ and $\partial_\sigma F(I_j;E_j)$ by point-shot and variational integrations. In the latter it differentiates the initial data and the right-hand side using forward-mode differentiation. It requires
+\[
+\partial_\sigma F(I_j;E_j)>0,\qquad
+N_j=m_j-\frac{F(m_j;E_j)}{\partial_\sigma F(I_j;E_j)}
+ \subset\operatorname{int}I_j .
+\]
+Interval Newton gives, for each fixed $\varepsilon\in E_j$, a unique zero in $I_j$ enclosed by $N_j$. The spectrum run starts with all $\sigma\in N_j$ and integrates up to $\alpha=\pi/2$ and then to $\alpha=\pi$. It verifies positive $K$ on both parts, the positive-cosine chart on the quarter arc, negative $\sigma$, positive $s_1$ at the quarter endpoint, and $0$ in the closing enclosure. The spectral checks are $-1$ in the enclosure of $Z(S/2)$ and $w(S/2)<0$.
+
+This run uses Arb through python-flint at $128$ bits with the power-series cap set to $400$. It uses the strict tube inclusion and Taylor construction of Section~\ref{sec:validated}, with a degree-$20$ polynomial, a degree-$21$ Lagrange remainder term, and a per-step bound of $10^{-14}$ on the absolute remainder in each component. Floating-point guesses select the centers and propose step sizes. All accepted steps and their error bounds are checked in ball arithmetic.
+
+All sixteen pieces pass in \texttt{anc/tail\_302\_16.log}. Across those pieces the $K$ lower bounds exceed $0.919$, and the upper endpoints printed for $w(S/2)$ are all below $-1.63$ with room for decimal rounding. Thus the half-period identity \eqref{eq:readout} gives
+\[
+                    z'(T)\ge 3.26\sqrt q\qquad(q\ge302).
+\]
+The program's success flag checks the sign and geometry. The quantitative bound uses the logged derivative enclosures and the exact identity.
+
+\subsection*{Independent quarter-period integration.}
+The checker \texttt{anc/check\_tail\_indep.py} shares the ODE derivation in Section~\ref{sec:rescaling} and uses different coordinates, interval arithmetic and spectral readout. It sets
+\[
+p=\frac{\tan(\delta x)}{\delta},\qquad
+b=\frac{\sec(\delta x)\tan(2\delta y)}{\delta},\qquad
+h=\tan(\alpha/2),\qquad M=1+\varepsilon p^2 .
+\]
+On the quarter arc $h\in[0,1]$, and $C=(1-h^2)/(1+h^2)$ and $B=2h/(1+h^2)$. Differentiating $p,b$ gives the system
+\[
+\begin{aligned}
+ K&=mpB-kbC, & \frac{ds}{dh}&=\frac{2}{(1+h^2)K},\\
+ p_s&=MC, & b_s&=\varepsilon pbC+2(M+\varepsilon b^2)B,\\
+ Z_s&=w, & w_s&=k(pC+bB)w-mZ .
+\end{aligned}
+\]
+The $h$-derivatives are obtained by multiplying the $s$-derivatives by $ds/dh$. Initially $(p,b,Z,w)=(0,\sigma/\sqrt{1-\varepsilon\sigma^2},1,0)$. Finite tangent coordinates give $c_1=M^{-1/2}$ and $c_2=(1+\varepsilon b^2/M)^{-1/2}$ with positive signs. Thus $b(1)=0$, $p(1)>0$ and positive $K$, together with negative $\sigma$, give the same closing and geometric conditions.
+
+On each of the same sixteen rational parameter intervals, a floating-point Runge--Kutta guess proposes two shots within $[-1.38,-1.36]$. The checker validates opposite strict signs of $b(1)$ at those shots for every parameter in the piece, then integrates the spectral equation over the whole bracket. A variational integration verifies $\partial_\sigma b(1)>0$ throughout the common interval $[-1.38,-1.36]$. The archived Newton root enclosures also lie in that interval. Since $b(1)=0$ and $F=0$ describe the same closing condition, the common interval identifies the same normalized root across the two calculations and at piece boundaries.
+
+All interval endpoints are integer multiples of $2^{-144}$. Products and reciprocals use outward integer rounding, and square roots use integer square root with outward rounding. A step in $h$ requires strict tube inclusion and a positive lower bound for $K$. The Taylor coefficients follow from series convolution and division. For the tail the checker uses $64$ steps, a degree-$5$ polynomial and a degree-$6$ remainder. The separate shooting and spectral check at $q=301$ uses $96$ steps, a degree-$13$ polynomial and a degree-$14$ remainder.
+
+For the spectral readout put $s_{\mathrm Q}=S/4$. In scaled time a second solution normalized by $(V,V_s)(0)=(0,1)$ is $V=-\cos r/\delta=p/\sqrt M$, by the coordinate eigenfunction. Its derivative is $c_1 C$, so $V_s(s_{\mathrm Q})=0$. Let $L$ be the fundamental matrix at $s_{\mathrm Q}$ with columns $(Z,w)^{\mathsf T}$ and $(V,V_s)^{\mathsf T}$, and put $R=\operatorname{diag}(1,-1)$. Reflection about $s_{\mathrm Q}$ makes $EG$ even there, so the transfer matrix from $0$ to $2s_{\mathrm Q}$ is
+\[
+ R L^{-1} R L=\begin{pmatrix}-1&0\\-2Z(s_{\mathrm Q})/V(s_{\mathrm Q})&-1\end{pmatrix}.
+\]
+The coefficients have period $2s_{\mathrm Q}$, so squaring gives $w(S)=4Z(s_{\mathrm Q})/V(s_{\mathrm Q})$. The checker tests the threshold $326/100$ in interval arithmetic on each piece. Its outward-rounded union enclosure is
+\[
+\frac{z'(T)}{\sqrt q}\in[3.452335042094788080,\ 3.548732639075829413]
+\qquad(q\ge302),
+\]
+which gives the independent bound $z'(T)\ge 3.452335\sqrt q$. At the separate parameter $1/301$, it verifies that its enclosures contain the historical outward comparison balls for the transformed shot and for $z'(T)$. Details of this comparison appear in \texttt{anc/CHECK\_astra.md}.
+
+\subsection*{Reproduction.}
+Run these commands from the paper directory.
+\begin{verbatim}
+python3 -I check_q.py 2 --full
+python3 -I check_q.py 2:301
+python3 -I anc/check_tail.py 302 16
+python3 -I anc/check_tail_indep.py
+\end{verbatim}
+The first three commands require \texttt{python-flint} version 0.9.0. The independent checker uses the Python standard library. The finite run prints \texttt{CERTIFIED q=...} for each integer. The tail run prints \texttt{ALL q >= 302 CERTIFIED}. The independent run prints the union enclosure and \texttt{PASS tail and separate q=301 point}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $2\le q\le301$, the finite certificate gives a shooting zero with the properties of Lemma~\ref{lem:profile} and $z'(T)>0$. For $q\ge302$, the Newton certificate gives a shooting zero for $\varepsilon=1/q$. The change of variables and the verified quarter arc give the same geometric properties and the half-period bound gives $z'(T)>0$. Thus the normalized CS profile exists for each integer $q\ge2$. Under \textup{(H2)} it is the profile of $M_q$, and \textup{(H1)} yields $\lambda_1(M_q)=2q-1$.
+\end{proof}
+
+\section{Discussion}\label{sec:discussion}
+
+The certificates establish existence, local isolation of the normalized shooting zero, closure, embeddedness, and positivity of the scalar derivative for every integer $q\ge2$. Hypothesis \textup{(H1)} is the spectral implication taken from Perdomo. Hypothesis \textup{(H2)} identifies the member of the family with the locally unique profile isolated by the computation. For $2\le q\le301$, uniqueness is certified only in the $\theta_0$ window $[m_q-10^{-4},m_q+10^{-4}]$ around the computed shooting center $m_q$. For $q=2$, $m_2\simeq0.188723706979$ and \texttt{results/q2\_full.log} records the local certificate and the full-period check. The wider scan in \texttt{results/uniq\_q2.log} records $7711$ undecided cells, spanning approximately $[0.61487305,0.69017578]$, for which the angular integration did not validate. The wider scan leaves uniqueness outside the local window undecided.
+
+For every $q\ge302$, \textup{(H2)} uses the common interval $\sigma\in[-1.38,-1.36]$. The strict sign bracket gives existence, and $\partial_\sigma b(1)>0$ throughout this interval for $\varepsilon\in[0,1/302]$ gives uniqueness there. The main certificate depends on the implementation of ball arithmetic and validated integration.
+
+Global uniqueness of CS profiles remains open \cite[Section~3]{CS}. A proof of global uniqueness, or a proof that every admissible normalized CS shooting zero lies in the verified intervals, would remove the identification condition. If additional profiles occur, their eigenvalues require separate control. Yau's eigenvalue conjecture for general embedded minimal hypersurfaces remains open.
+
+\section*{AI-use statement}
+Anthropic Claude Code (Claude Opus) and OpenAI Codex (GPT-6.2) were used for derivations, programs, checking and drafting. The author is responsible for the content.
+
+\begin{thebibliography}{99}
+
+\bibitem{Arb} F.~Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius interval arithmetic}, IEEE Trans. Comput. \textbf{66} (2017), 1281--1292.
+
+\bibitem{Brendle} S.~Brendle, \emph{Minimal surfaces in $S^3$: a survey of recent results}, Bull. Math. Sci. \textbf{3} (2013), 133--171, \href{https://doi.org/10.1007/s13373-013-0034-2}{doi:10.1007/s13373-013-0034-2}.
+
+\bibitem{CS} A.~Carlotto and M.~B.~Schulz, \emph{Minimal hypertori in the four-dimensional sphere}, Ars Inveniendi Analytica (2023), Paper No.~8, arXiv:2109.11768.
+
+\bibitem{Chang} S.~Chang, \emph{On minimal hypersurfaces with constant scalar curvatures in $S^4$}, J. Differential Geom. \textbf{37} (1993), 523--534.
+
+\bibitem{ChoiWang} H.~I.~Choi and A.~N.~Wang, \emph{A first eigenvalue estimate for minimal hypersurfaces}, J. Differential Geom. \textbf{18} (1983), 559--562.
+
+\bibitem{ChoeSoret} J.~Choe and M.~Soret, \emph{First eigenvalue of symmetric minimal surfaces in $\Sph^3$}, Indiana Univ. Math. J. \textbf{58} (2009), \href{https://doi.org/10.1512/iumj.2009.58.3192}{doi:10.1512/iumj.2009.58.3192}.
+
+\bibitem{DSS} J.~A.~J.~Duncan, Y.~Sire and J.~Spruck, \emph{An improved eigenvalue estimate for embedded minimal hypersurfaces in the sphere}, Int. Math. Res. Not. IMRN \textbf{2024}, no.~18, 12556--12567, \href{https://doi.org/10.1093/imrn/rnae154}{doi:10.1093/imrn/rnae154}.
+
+\bibitem{HL} W.-Y.~Hsiang and H.~B.~Lawson, Jr., \emph{Minimal submanifolds of low cohomogeneity}, J. Differential Geom. \textbf{5} (1971), 1--38.
+
+\bibitem{Lohner} R.~J.~Lohner, \emph{Enclosing the solutions of ordinary initial and boundary value problems}, in: Computer Arithmetic: Scientific Computation and Programming Languages, Teubner, Stuttgart, 1987, 255--286.
+
+\bibitem{MW} W.~Magnus and S.~Winkler, \emph{Hill's Equation}, Interscience, New York, 1966.
+
+\bibitem{Moore} R.~E.~Moore, \emph{Interval Analysis}, Prentice-Hall, Englewood Cliffs, 1966.
+
+\bibitem{MOU} H.~Muto, Y.~Ohnita and H.~Urakawa, \emph{Homogeneous minimal hypersurfaces in the unit spheres and the first eigenvalues of their Laplacian}, Tohoku Math. J. \textbf{36} (1984), 253--267.
+
+\bibitem{NJC} N.~S.~Nedialkov, K.~R.~Jackson and G.~F.~Corliss, \emph{Validated solutions of initial value problems for ordinary differential equations}, Appl. Math. Comput. \textbf{105} (1999), 21--68.
+
+\bibitem{P1} O.~Perdomo, \emph{The stability index and Yau's conjecture for Carlotto--Schulz minimal hypertori}, arXiv:2508.09104v2 (15 September 2025).
+
+\bibitem{P2} O.~Perdomo, \emph{The stability index and Yau's conjecture for Carlotto--Schulz minimal hypertori, part II}, arXiv:2606.16980v1 (2026).
+
+\bibitem{SaavedraCV} J.~Saavedra and A.~J.~Castrill\'on V\'asquez, \emph{Symmetries and the first Laplace eigenvalue of Lawson surfaces}, arXiv:2604.17731 (2026).
+
+\bibitem{Solomon} B.~Solomon, \emph{The harmonic analysis of cubic isoparametric minimal hypersurfaces I, II}, Amer. J. Math. \textbf{112} (1990), 157--203 and 205--241.
+
+\bibitem{TangYan} Z.~Tang and W.~Yan, \emph{Isoparametric foliation and Yau conjecture on the first eigenvalue}, J. Differential Geom. \textbf{94} (2013), 521--540.
+
+\bibitem{Yau} S.-T.~Yau, \emph{Problem section}, in: Seminar on Differential Geometry, Ann. of Math. Stud. \textbf{102}, Princeton Univ. Press, 1982, 669--706.
+
+\bibitem{JYu} J.~Yu, \emph{On the first eigenvalue of embedded minimal hypersurfaces in the unit sphere}, arXiv:2606.10962 (2026).
+
+\bibitem{Zeng} L.~Zeng, \emph{The first eigenvalue of embedded minimal hypersurfaces in the unit sphere I: Yau's conjecture}, unrefereed preprint, arXiv:2508.06123v1 (2025).
+
+\bibitem{Zhao3} Y.~Zhao, \emph{First eigenvalue of embedded minimal surfaces in $S^3$}, Acta Math. Sin. (Engl. Ser.) \textbf{42} (2026), 2025--2037, \href{https://doi.org/10.1007/s10114-026-5125-6}{doi:10.1007/s10114-026-5125-6}. Earlier version: arXiv:2304.06524v3 (2023).
+
+\bibitem{ZhaoAll} Y.~Zhao, \emph{The first eigenvalue of embedded minimal hypersurfaces in the unit sphere}, arXiv:2603.20890 (2026).
+
+\end{thebibliography}
+\end{document}

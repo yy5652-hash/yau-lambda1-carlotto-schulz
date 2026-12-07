@@ -1,0 +1,1600 @@
+q = 302  (M = S^301 x S^301 x S^1 in S^604, lambda target 2q-1 = 603)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746064015671614220644381152769 +/- 2.68e-31]
+  G'(I)                                      = [1.3665495 +/- 0.0281]
+  r0 = pi - r(T/4)                           = [1.542920196565772738926799 +/- 4.41e-25]
+  T                                          = [0.2134918490142920500231714 +/- 8.62e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 16.7465925
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [60.83333747057111027527073 +/- 1.29e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 53.6 s
+CERTIFIED q=302: z'(T) in [60.8333374706 +/- 2.89e-11] > 0 (margin: z'(T) >= 60.833337)
+q = 304  (M = S^303 x S^303 x S^1 in S^608, lambda target 2q-1 = 607)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746193902930182999351998170955 +/- 2.22e-31]
+  G'(I)                                      = [1.3665483 +/- 0.0281]
+  r0 = pi - r(T/4)                           = [1.543012151873908488901284 +/- 1.02e-25]
+  T                                          = [0.2127873905106311497388334 +/- 3.72e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 16.8016650
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [61.03446563412020082133676 +/- 1.51e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 53.9 s
+CERTIFIED q=304: z'(T) in [61.0344656341 +/- 2.03e-11] > 0 (margin: z'(T) >= 61.034465)
+q = 306  (M = S^305 x S^305 x S^1 in S^612, lambda target 2q-1 = 611)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746322511906513107116191653754 +/- 3.12e-31]
+  G'(I)                                      = [1.3665472 +/- 0.0282]
+  r0 = pi - r(T/4)                           = [1.543103203145426414388096 +/- 2.81e-25]
+  T                                          = [0.2120898597955342717984832 +/- 2.74e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 16.8565517
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [61.23493320162913659432331 +/- 3.23e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.1 s
+CERTIFIED q=306: z'(T) in [61.2349332016 +/- 2.92e-11] > 0 (margin: z'(T) >= 61.234933)
+q = 308  (M = S^307 x S^307 x S^1 in S^616, lambda target 2q-1 = 615)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746449863430952698046853215547 +/- 3.49e-31]
+  G'(I)                                      = [1.3665460 +/- 0.0283]
+  r0 = pi - r(T/4)                           = [1.543193365096886143884974 +/- 1.58e-26]
+  T                                          = [0.2113991440596567796755260 +/- 1.46e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 16.9112708
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [61.43474663962218577260093 +/- 3.82e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.7 s
+CERTIFIED q=308: z'(T) in [61.4347466396 +/- 2.22e-11] > 0 (margin: z'(T) >= 61.434746)
+q = 310  (M = S^309 x S^309 x S^1 in S^620, lambda target 2q-1 = 619)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746575977861706884256682342840 +/- 9.32e-32]
+  G'(I)                                      = [1.3665449 +/- 0.0284]
+  r0 = pi - r(T/4)                           = [1.543282652111624032001227 +/- 3.57e-25]
+  T                                          = [0.2107151330487338559568570 +/- 3.39e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 16.9658094
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [61.63391230980854006320389 +/- 2.69e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 53.7 s
+CERTIFIED q=310: z'(T) in [61.6339123098 +/- 8.55e-12] > 0 (margin: z'(T) >= 61.633912)
+q = 312  (M = S^311 x S^311 x S^1 in S^624, lambda target 2q-1 = 623)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746700875098508493395135603951 +/- 1.47e-31]
+  G'(I)                                      = [1.3665438 +/- 0.0285]
+  r0 = pi - r(T/4)                           = [1.543371078249391621351768 +/- 3.63e-25]
+  T                                          = [0.2100377189896527636208068 +/- 1.11e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.0201824
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [61.83243647144546899831936 +/- 1.28e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 53.9 s
+CERTIFIED q=312: z'(T) in [61.8324364714 +/- 4.55e-11] > 0 (margin: z'(T) >= 61.832436)
+q = 314  (M = S^313 x S^313 x S^1 in S^628, lambda target 2q-1 = 627)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746824574595808122820736979876 +/- 2.55e-32]
+  G'(I)                                      = [1.3665427 +/- 0.0286]
+  r0 = pi - r(T/4)                           = [1.543458657255655535465406 +/- 4.99e-26]
+  T                                          = [0.2093667965191227390337928 +/- 3.21e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.0840015
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [62.03032528363341134336829 +/- 2.85e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 53.9 s
+CERTIFIED q=314: z'(T) in [62.0303252836 +/- 3.35e-11] > 0 (margin: z'(T) >= 62.030325)
+q = 316  (M = S^315 x S^315 x S^1 in S^632, lambda target 2q-1 = 631)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.746947095375503339728213091220 +/- 2.7e-34]
+  G'(I)                                      = [1.3665416 +/- 0.0287]
+  r0 = pi - r(T/4)                           = [1.543545402570572768701441 +/- 1.64e-25]
+  T                                          = [0.2087022626148353318789430 +/- 2.66e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.1368594
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [62.22758480754538430302501 +/- 6.44e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 54.1 s
+CERTIFIED q=316: z'(T) in [62.2275848075 +/- 4.54e-11] > 0 (margin: z'(T) >= 62.227584)
+q = 318  (M = S^317 x S^317 x S^1 in S^636, lambda target 2q-1 = 635)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747068456039225936796513937587 +/- 3.09e-32]
+  G'(I)                                      = [1.3665406 +/- 0.0288]
+  r0 = pi - r(T/4)                           = [1.543631327337654678632531 +/- 2.78e-25]
+  T                                          = [0.2080440165290130781745172 +/- 1.29e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.1895410
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [62.42422100859299342351640 +/- 2.44e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 193, time 54.2 s
+CERTIFIED q=318: z'(T) in [62.4242210086 +/- 7.01e-12] > 0 (margin: z'(T) >= 62.424221)
+q = 320  (M = S^319 x S^319 x S^1 in S^640, lambda target 2q-1 = 639)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747188674780205263281149404981 +/- 1.39e-31]
+  G'(I)                                      = [1.3665395 +/- 0.0289]
+  r0 = pi - r(T/4)                           = [1.543716444412132361000067 +/- 1.42e-26]
+  T                                          = [0.2073919597242491932929693 +/- 2.03e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.2422830
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [62.62023975853123290701899 +/- 4.35e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.2 s
+CERTIFIED q=320: z'(T) in [62.6202397585 +/- 3.13e-11] > 0 (margin: z'(T) >= 62.620239)
+q = 322  (M = S^321 x S^321 x S^1 in S^644, lambda target 2q-1 = 643)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747307769394724808971937081297 +/- 4.78e-31]
+  G'(I)                                      = [1.3665385 +/- 0.0289]
+  r0 = pi - r(T/4)                           = [1.543800766369035495099134 +/- 2.12e-25]
+  T                                          = [0.2067459958115455184428728 +/- 2.99e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.3083718
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [62.81564683750417723264720 +/- 4.68e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.0 s
+CERTIFIED q=322: z'(T) in [62.8156468375 +/- 4.18e-12] > 0 (margin: z'(T) >= 62.815646)
+q = 324  (M = S^323 x S^323 x S^1 in S^648, lambda target 2q-1 = 647)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747425757293188420300776226416 +/- 4.99e-31]
+  G'(I)                                      = [1.3665375 +/- 0.0290]
+  r0 = pi - r(T/4)                           = [1.543884305510996186357433 +/- 4.38e-25]
+  T                                          = [0.2061060304904602613761679 +/- 1.53e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.3615855
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.01044793603358028850538 +/- 3.67e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.2 s
+CERTIFIED q=324: z'(T) in [63.0104479360 +/- 3.36e-11] > 0 (margin: z'(T) >= 63.010447)
+q = 326  (M = S^325 x S^325 x S^1 in S^652, lambda target 2q-1 = 651)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747542655510811771518361686855 +/- 1.41e-31]
+  G'(I)                                      = [1.3665365 +/- 0.0291]
+  r0 = pi - r(T/4)                           = [1.543967073875788801115530 +/- 4.79e-25]
+  T                                          = [0.2054719714912811541168960 +/- 2.42e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.4146402
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.20464865695231744412561 +/- 4.82e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.2 s
+CERTIFIED q=326: z'(T) in [63.2046486570 +/- 4.77e-11] > 0 (margin: z'(T) >= 63.204648)
+q = 328  (M = S^327 x S^327 x S^1 in S^656, lambda target 2q-1 = 655)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747658480717953996835500222791 +/- 1.02e-32]
+  G'(I)                                      = [1.3665355 +/- 0.0292]
+  r0 = pi - r(T/4)                           = [1.544049083243616284490912 +/- 4.64e-25]
+  T                                          = [0.2048437285191435203614426 +/- 1.61e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.4675426
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 2e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.39825451728452892849602 +/- 2.43e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 50.2 s
+CERTIFIED q=328: z'(T) in [63.3982545173 +/- 1.55e-11] > 0 (margin: z'(T) >= 63.398254)
+q = 330  (M = S^329 x S^329 x S^1 in S^660, lambda target 2q-1 = 659)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747773249230103709470641636261 +/- 2.44e-31]
+  G'(I)                                      = [1.3665345 +/- 0.0293]
+  r0 = pi - r(T/4)                           = [1.544130345144152974120370 +/- 2.48e-25]
+  T                                          = [0.2042212132000164151258159 +/- 3.21e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.5202825
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.59127095007424933374939 +/- 2.44e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.1 s
+CERTIFIED q=330: z'(T) in [63.5912709501 +/- 2.58e-11] > 0 (margin: z'(T) >= 63.591270)
+q = 332  (M = S^331 x S^331 x S^1 in S^664, lambda target 2q-1 = 663)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747886977017532988531439463262 +/- 2.69e-31]
+  G'(I)                                      = [1.3665335 +/- 0.0294]
+  r0 = pi - r(T/4)                           = [1.544210870863353469030459 +/- 2.59e-25]
+  T                                          = [0.2036043390284834806869700 +/- 4.70e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.5728720
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.78370330616423785742307 +/- 3.38e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.9 s
+CERTIFIED q=332: z'(T) in [63.7837033062 +/- 3.58e-11] > 0 (margin: z'(T) >= 63.783703)
+q = 334  (M = S^333 x S^333 x S^1 in S^668, lambda target 2q-1 = 667)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.747999679714632302589989881830 +/- 1.38e-31]
+  G'(I)                                      = [1.3665326 +/- 0.0295]
+  r0 = pi - r(T/4)                           = [1.544290671450036682484374 +/- 1.40e-25]
+  T                                          = [0.2029930213172484666335061 +/- 4.25e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.6253059
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [63.97555685592665685635260 +/- 1.37e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.0 s
+CERTIFIED q=334: z'(T) in [63.9755568559 +/- 2.67e-11] > 0 (margin: z'(T) >= 63.975556)
+q = 336  (M = S^335 x S^335 x S^1 in S^672, lambda target 2q-1 = 671)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748111372628938757819342515303 +/- 1.46e-31]
+  G'(I)                                      = [1.3665316 +/- 0.0296]
+  r0 = pi - r(T/4)                           = [1.544369757722253799083568 +/- 1.60e-25]
+  T                                          = [0.2023871771482984979832646 +/- 2.53e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.6775936
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 2e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [64.16683679094718225175209 +/- 4.87e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 50.2 s
+CERTIFIED q=336: z'(T) in [64.1668367909 +/- 4.72e-11] > 0 (margin: z'(T) >= 64.166836)
+q = 338  (M = S^337 x S^337 x S^1 in S^676, lambda target 2q-1 = 675)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748222070749869506889970734985 +/- 2.60e-32]
+  G'(I)                                      = [1.3665307 +/- 0.0297]
+  r0 = pi - r(T/4)                           = [1.544448140273448468433540 +/- 1.76e-25]
+  T                                          = [0.2017867253256611532905530 +/- 4.13e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.7297318
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [64.35754822566406814598233 +/- 4.69e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.2 s
+CERTIFIED q=338: z'(T) in [64.3575482257 +/- 3.60e-11] > 0 (margin: z'(T) >= 64.357548)
+q = 340  (M = S^339 x S^339 x S^1 in S^680, lambda target 2q-1 = 679)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748331788757171630834815661912 +/- 7.1e-34]
+  G'(I)                                      = [1.3665298 +/- 0.0297]
+  r0 = pi - r(T/4)                           = [1.544525829478417199161245 +/- 3.19e-25]
+  T                                          = [0.2011915863296942433179554 +/- 4.78e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.7817032
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [64.54769619896362954355663 +/- 1.52e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.0 s
+CERTIFIED q=340: z'(T) in [64.5476961990 +/- 3.64e-11] > 0 (margin: z'(T) >= 64.547696)
+q = 342  (M = S^341 x S^341 x S^1 in S^684, lambda target 2q-1 = 683)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748440541029099308237275356855 +/- 3.65e-31]
+  G'(I)                                      = [1.3665289 +/- 0.0298]
+  r0 = pi - r(T/4)                           = [1.544602835499077566913566 +/- 4.93e-25]
+  T                                          = [0.2006016822728498685050036 +/- 6.23e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.8335174
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [64.73728567573355117672545 +/- 1.90e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.7 s
+CERTIFIED q=342: z'(T) in [64.7372856757 +/- 3.36e-11] > 0 (margin: z'(T) >= 64.737285)
+q = 344  (M = S^343 x S^343 x S^1 in S^688, lambda target 2q-1 = 687)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748548341650328612929613840469 +/- 3.43e-31]
+  G'(I)                                      = [1.3665280 +/- 0.0299]
+  r0 = pi - r(T/4)                           = [1.544679168290051517155352 +/- 6.59e-26]
+  T                                          = [0.2000169368568568879373952 +/- 3.52e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.8851884
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [64.92632154837537699166691 +/- 3.37e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.8 s
+CERTIFIED q=344: z'(T) in [64.9263215484 +/- 2.47e-11] > 0 (margin: z'(T) >= 64.926321)
+q = 346  (M = S^345 x S^345 x S^1 in S^692, lambda target 2q-1 = 691)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748655204419619831549441604436 +/- 3.65e-31]
+  G'(I)                                      = [1.3665271 +/- 0.0300]
+  r0 = pi - r(T/4)                           = [1.544754837604070727166748 +/- 1.10e-26]
+  T                                          = [0.1994372753312683611396279 +/- 2.97e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.9367211
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [65.11480863827748373409282 +/- 2.72e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 55.0 s
+CERTIFIED q=346: z'(T) in [65.1148086383 +/- 2.26e-11] > 0 (margin: z'(T) >= 65.114808)
+q = 348  (M = S^347 x S^347 x S^1 in S^696, lambda target 2q-1 = 695)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748761142857236764511261112218 +/- 1.58e-31]
+  G'(I)                                      = [1.3665262 +/- 0.0301]
+  r0 = pi - r(T/4)                           = [1.544829852997210690715870 +/- 8.69e-26]
+  T                                          = [0.1988626244533228336708343 +/- 1.3e-29]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 17.9881164
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [65.30275169724979316878548 +/- 4.20e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.5 s
+CERTIFIED q=348: z'(T) in [65.3027516972 +/- 4.99e-11] > 0 (margin: z'(T) >= 65.302751)
+q = 350  (M = S^349 x S^349 x S^1 in S^700, lambda target 2q-1 = 699)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748866170212132067007600718911 +/- 2.10e-31]
+  G'(I)                                      = [1.3665253 +/- 0.0302]
+  r0 = pi - r(T/4)                           = [1.544904223833959902610909 +/- 2.27e-25]
+  T                                          = [0.1982929124490705346736667 +/- 1.43e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.0393747
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [65.49015540892143066826015 +/- 4.74e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.6 s
+CERTIFIED q=350: z'(T) in [65.4901554089 +/- 2.15e-11] > 0 (margin: z'(T) >= 65.490155)
+q = 352  (M = S^351 x S^351 x S^1 in S^704, lambda target 2q-1 = 703)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.748970299468907299430890419758 +/- 7.11e-32]
+  G'(I)                                      = [1.3665245 +/- 0.0303]
+  r0 = pi - r(T/4)                           = [1.544977959292130247922919 +/- 4.53e-25]
+  T                                          = [0.1977280689757176452973722 +/- 4.37e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.0904920
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [65.67702439010249310930489 +/- 1.44e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.5 s
+CERTIFIED q=352: z'(T) in [65.6770243901 +/- 2.51e-12] > 0 (margin: z'(T) >= 65.677024)
+q = 354  (M = S^353 x S^353 x S^1 in S^708, lambda target 2q-1 = 707)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749073543354555988041077238540 +/- 7.88e-32]
+  G'(I)                                      = [1.3665236 +/- 0.0304]
+  r0 = pi - r(T/4)                           = [1.545051068367614441371080 +/- 4.50e-26]
+  T                                          = [0.1971680250851437870146706 +/- 2.41e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.1414735
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [65.86336319211104612598870 +/- 9.6e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.4 s
+CERTIFIED q=354: z'(T) in [65.8633631921 +/- 1.11e-11] > 0 (margin: z'(T) >= 65.863363)
+q = 356  (M = S^355 x S^355 x S^1 in S^712, lambda target 2q-1 = 711)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749175914344997645795997594274 +/- 2.54e-31]
+  G'(I)                                      = [1.3665228 +/- 0.0304]
+  r0 = pi - r(T/4)                           = [1.545123559878996115474609 +/- 2.01e-25]
+  T                                          = [0.1966127131885497736649689 +/- 7.10e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.1923206
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.04917630206642969243397 +/- 4.02e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.1 s
+CERTIFIED q=356: z'(T) in [66.0491763021 +/- 3.36e-11] > 0 (margin: z'(T) >= 66.049176)
+q = 358  (M = S^357 x S^357 x S^1 in S^716, lambda target 2q-1 = 715)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749277424671410369071474784032 +/- 7.70e-32]
+  G'(I)                                      = [1.3665220 +/- 0.0305]
+  r0 = pi - r(T/4)                           = [1.545195442472017920939513 +/- 1.90e-25]
+  T                                          = [0.1960620670221944756542659 +/- 3.55e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.2430343
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.23446814414991166167555 +/- 1.30e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.2 s
+CERTIFIED q=358: z'(T) in [66.2344681441 +/- 5.00e-11] > 0 (margin: z'(T) >= 66.234468)
+q = 360  (M = S^359 x S^359 x S^1 in S^720, lambda target 2q-1 = 719)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749378086326369307640774724270 +/- 2.52e-31]
+  G'(I)                                      = [1.3665212 +/- 0.0306]
+  r0 = pi - r(T/4)                           = [1.545266724623912778742196 +/- 5.35e-26]
+  T                                          = [0.1955160216141813638986833 +/- 2.57e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.2935758
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.41924308083369118631766 +/- 6.30e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.0 s
+CERTIFIED q=360: z'(T) in [66.4192430808 +/- 3.38e-11] > 0 (margin: z'(T) >= 66.419243)
+q = 362  (M = S^361 x S^361 x S^1 in S^724, lambda target 2q-1 = 723)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749477911069798001924734478403 +/- 1.63e-31]
+  G'(I)                                      = [1.3665204 +/- 0.0307]
+  r0 = pi - r(T/4)                           = [1.545337414647603209910157 +/- 4.24e-25]
+  T                                          = [0.1949745132522569393101302 +/- 3.31e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.3438921
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.60350541407921781481345 +/- 1.22e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.7 s
+CERTIFIED q=362: z'(T) in [66.6035054141 +/- 2.09e-11] > 0 (margin: z'(T) >= 66.603505)
+q = 364  (M = S^363 x S^363 x S^1 in S^728, lambda target 2q-1 = 727)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749576910434739292379131420876 +/- 4.78e-31]
+  G'(I)                                      = [1.3665196 +/- 0.0308]
+  r0 = pi - r(T/4)                           = [1.545407520695773465530900 +/- 1.60e-26]
+  T                                          = [0.1944374794525848151253124 +/- 5.98e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.3940716
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.78725938650575742046120 +/- 3.39e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.8 s
+CERTIFIED q=364: z'(T) in [66.7872593865 +/- 5.77e-12] > 0 (margin: z'(T) >= 66.787259)
+q = 366  (M = S^365 x S^365 x S^1 in S^732, lambda target 2q-1 = 731)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749675095732952230214453018984 +/- 4.71e-31]
+  G'(I)                                      = [1.3665188 +/- 0.0309]
+  r0 = pi - r(T/4)                           = [1.545477050764818985523742 +/- 3.95e-25]
+  T                                          = [0.1939048589294607081655813 +/- 6.10e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.4440849
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [66.97050918253010290890139 +/- 3.30e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.7 s
+CERTIFIED q=366: z'(T) in [66.9705091825 +/- 3.02e-11] > 0 (margin: z'(T) >= 66.970509)
+q = 368  (M = S^367 x S^367 x S^1 in S^736, lambda target 2q-1 = 735)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749772478060341155747301596456 +/- 1.05e-31]
+  G'(I)                                      = [1.3665180 +/- 0.0310]
+  r0 = pi - r(T/4)                           = [1.545546012698677529695337 +/- 1.02e-25]
+  T                                          = [0.1933765915659350149490407 +/- 1.86e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.4938938
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [67.15325892947829579789141 +/- 4.36e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.4 s
+CERTIFIED q=368: z'(T) in [67.1532589295 +/- 2.18e-11] > 0 (margin: z'(T) >= 67.153258)
+q = 370  (M = S^369 x S^369 x S^1 in S^740, lambda target 2q-1 = 739)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749869068302222859904102495735 +/- 2.46e-31]
+  G'(I)                                      = [1.3665172 +/- 0.0310]
+  r0 = pi - r(T/4)                           = [1.545614414192546148105997 +/- 2.55e-26]
+  T                                          = [0.1928526183853110030077305 +/- 3.50e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.5435640
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [67.33551269867019420771997 +/- 2.71e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.8 s
+CERTIFIED q=370: z'(T) in [67.3355126987 +/- 2.99e-11] > 0 (margin: z'(T) >= 67.335512)
+q = 372  (M = S^371 x S^371 x S^1 in S^744, lambda target 2q-1 = 743)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.749964877138437505115724732122 +/- 4.10e-31]
+  G'(I)                                      = [1.3665165 +/- 0.0311]
+  r0 = pi - r(T/4)                           = [1.545682262796487989364191 +/- 1.18e-27]
+  T                                          = [0.1923328815234879401405570 +/- 1.59e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.5931163
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [67.51727450647769348230630 +/- 3.19e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.8 s
+CERTIFIED q=372: z'(T) in [67.5172745065 +/- 2.24e-11] > 0 (margin: z'(T) >= 67.517274)
+q = 374  (M = S^373 x S^373 x S^1 in S^748, lambda target 2q-1 = 747)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750059915048308753470187832562 +/- 2.69e-31]
+  G'(I)                                      = [1.3665157 +/- 0.0312]
+  r0 = pi - r(T/4)                           = [1.545749565918932784729326 +/- 3.73e-25]
+  T                                          = [0.1918173242021197178173594 +/- 4.27e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.6424680
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [67.69854831535737752335244 +/- 3.32e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 53.8 s
+CERTIFIED q=374: z'(T) in [67.6985483154 +/- 4.27e-11] > 0 (margin: z'(T) >= 67.698548)
+q = 376  (M = S^375 x S^375 x S^1 in S^752, lambda target 2q-1 = 751)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750154192315458331976758885810 +/- 3.32e-31]
+  G'(I)                                      = [1.3665150 +/- 0.0313]
+  r0 = pi - r(T/4)                           = [1.545816330830074692449408 +/- 3.05e-27]
+  T                                          = [0.1913058907025607025245817 +/- 4.77e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.6916773
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [67.87933803485835190928353 +/- 4.24e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 54.3 s
+CERTIFIED q=376: z'(T) in [67.8793380349 +/- 4.17e-11] > 0 (margin: z'(T) >= 67.879338)
+q = 378  (M = S^377 x S^377 x S^1 in S^756, lambda target 2q-1 = 755)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750247719032480056616202745498 +/- 2.80e-31]
+  G'(I)                                      = [1.3665142 +/- 0.0314]
+  r0 = pi - r(T/4)                           = [1.545882564665171040223607 +/- 2.16e-25]
+  T                                          = [0.1907985263405716733257560 +/- 3.77e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.7407662
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.05964752260598393623223 +/- 9.80e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 55.2 s
+CERTIFIED q=378: z'(T) in [68.0596475226 +/- 6.00e-12] > 0 (margin: z'(T) >= 68.059647)
+q = 380  (M = S^379 x S^379 x S^1 in S^760, lambda target 2q-1 = 759)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750340505105478138015448446682 +/- 1.95e-31]
+  G'(I)                                      = [1.3665136 +/- 0.0314]
+  r0 = pi - r(T/4)                           = [1.545948274427745363713389 +/- 6.04e-26]
+  T                                          = [0.1902951774417597779616422 +/- 2.77e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.7897056
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.23948058526224981166297 +/- 4.40e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 55.4 s
+CERTIFIED q=380: z'(T) in [68.2394805853 +/- 3.78e-11] > 0 (margin: z'(T) >= 68.239480)
+q = 382  (M = S^381 x S^381 x S^1 in S^764, lambda target 2q-1 = 763)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750432560258474401624390203411 +/- 2.11e-31]
+  G'(I)                                      = [1.3665128 +/- 0.0315]
+  r0 = pi - r(T/4)                           = [1.546013466992698005302302 +/- 4.00e-25]
+  T                                          = [0.1897957913177274659499678 +/- 2.17e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.8384666
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 3e-30]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 3e-30]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.41884097946336530646834 +/- 4.79e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 51.9 s
+CERTIFIED q=382: z'(T) in [68.4188409795 +/- 3.67e-11] > 0 (margin: z'(T) >= 68.418840)
+q = 384  (M = S^383 x S^383 x S^1 in S^768, lambda target 2q-1 = 767)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750523894037688873747432954272 +/- 1.34e-31]
+  G'(I)                                      = [1.3665121 +/- 0.0316]
+  r0 = pi - r(T/4)                           = [1.546078149109327409514067 +/- 2.28e-25]
+  T                                          = [0.1893003162429063377399986 +/- 1.84e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.8871307
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.59773241273535318486154 +/- 3.09e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 55.9 s
+CERTIFIED q=384: z'(T) in [68.5977324127 +/- 3.54e-11] > 0 (margin: z'(T) >= 68.597732)
+q = 386  (M = S^385 x S^385 x S^1 in S^772, lambda target 2q-1 = 771)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750614515815698011276240468735 +/- 4.87e-31]
+  G'(I)                                      = [1.3665114 +/- 0.0317]
+  r0 = pi - r(T/4)                           = [1.546142327404265129348685 +/- 1.40e-25]
+  T                                          = [0.1888087014320527862797239 +/- 2.63e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.9356931
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.77615854438817864165296 +/- 2.64e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 194, time 56.1 s
+CERTIFIED q=386: z'(T) in [68.7761585444 +/- 1.19e-11] > 0 (margin: z'(T) >= 68.776158)
+q = 388  (M = S^387 x S^387 x S^1 in S^776, lambda target 2q-1 = 775)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750704434795474687089078408062 +/- 4.49e-31]
+  G'(I)                                      = [1.3665107 +/- 0.0317]
+  r0 = pi - r(T/4)                           = [1.546206008384327441009978 +/- 4.74e-25]
+  T                                          = [0.1883208970183832034884555 +/- 5.17e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 18.9840726
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [68.95412298638906274408900 +/- 1.23e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 195, time 56.3 s
+CERTIFIED q=388: z'(T) in [68.9541229864 +/- 1.10e-11] > 0 (margin: z'(T) >= 68.954122)
+q = 390  (M = S^389 x S^389 x S^1 in S^780, lambda target 2q-1 = 779)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750793660014313884453567657829 +/- 4.16e-31]
+  G'(I)                                      = [1.3665100 +/- 0.0318]
+  r0 = pi - r(T/4)                           = [1.546269198439286352813516 +/- 2.20e-25]
+  T                                          = [0.1878368540323273811055686 +/- 2.73e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.0323231
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [69.13162930421556346283237 +/- 2.97e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 195, time 56.5 s
+CERTIFIED q=390: z'(T) in [69.1316293042 +/- 1.56e-11] > 0 (margin: z'(T) >= 69.131629)
+q = 392  (M = S^391 x S^391 x S^1 in S^784, lambda target 2q-1 = 783)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750882200347647902040997375724 +/- 4.91e-31]
+  G'(I)                                      = [1.3665094 +/- 0.0319]
+  r0 = pi - r(T/4)                           = [1.546331903844562687233352 +/- 4.01e-25]
+  T                                          = [0.1873565243808795551094654 +/- 4.40e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.0885203
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [69.30868101768899424818463 +/- 4.95e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 195, time 57.2 s
+CERTIFIED q=392: z'(T) in [69.3086810177 +/- 1.11e-11] > 0 (margin: z'(T) >= 69.308681)
+q = 394  (M = S^393 x S^393 x S^1 in S^788, lambda target 2q-1 = 787)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.750970064512754725997863447389 +/- 3.46e-31]
+  G'(I)                                      = [1.3665087 +/- 0.0320]
+  r0 = pi - r(T/4)                           = [1.546394130763843812834846 +/- 4.45e-25]
+  T                                          = [0.1868798608275273271704747 +/- 4.80e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.1490453
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [69.48528160178873122933095 +/- 4.95e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.5 s
+CERTIFIED q=394: z'(T) in [69.4852816018 +/- 1.13e-11] > 0 (margin: z'(T) >= 69.485281)
+q = 396  (M = S^395 x S^395 x S^1 in S^792, lambda target 2q-1 = 791)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751057261072363086608017619807 +/- 2.04e-31]
+  G'(I)                                      = [1.3665080 +/- 0.0321]
+  r0 = pi - r(T/4)                           = [1.546455885251628505027041 +/- 2.36e-25]
+  T                                          = [0.1864068169727394471224400 +/- 3.34e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.1964005
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 3e-30]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 3e-30]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [69.66143448744794195389696 +/- 6.67e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 54.6 s
+CERTIFIED q=396: z'(T) in [69.6614344874 +/- 4.80e-11] > 0 (margin: z'(T) >= 69.661434)
+q = 398  (M = S^397 x S^397 x S^1 in S^796, lambda target 2q-1 = 795)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751143798438157584117478175139 +/- 4.97e-31]
+  G'(I)                                      = [1.3665074 +/- 0.0322]
+  r0 = pi - r(T/4)                           = [1.546517173255701320941110 +/- 1.12e-25]
+  T                                          = [0.1859373472349941588251379 +/- 3.97e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.2436869
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [69.83714306233125111167011 +/- 4.59e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 58.4 s
+CERTIFIED q=398: z'(T) in [69.8371430623 +/- 3.13e-11] > 0 (margin: z'(T) >= 69.837143)
+q = 400  (M = S^399 x S^399 x S^1 in S^800, lambda target 2q-1 = 799)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751229684874187141000064480564 +/- 3.07e-31]
+  G'(I)                                      = [1.3665067 +/- 0.0322]
+  r0 = pi - r(T/4)                           = [1.546578000619538784102032 +/- 4.27e-25]
+  T                                          = [0.1854714068323304995733778 +/- 4.28e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.2907705
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.01241067159484187064368 +/- 4.61e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 58.0 s
+CERTIFIED q=400: z'(T) in [70.0124106716 +/- 5.18e-12] > 0 (margin: z'(T) >= 70.012410)
+q = 402  (M = S^401 x S^401 x S^1 in S^804, lambda target 2q-1 = 803)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751314928500179916046927969492 +/- 6.27e-32]
+  G'(I)                                      = [1.3665061 +/- 0.0323]
+  r0 = pi - r(T/4)                           = [1.546638373084649588720124 +/- 3.95e-25]
+  T                                          = [0.1850089517644056018384928 +/- 3.57e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.3377775
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.18724061862947526766884 +/- 1.45e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 54.0 s
+CERTIFIED q=402: z'(T) in [70.1872406186 +/- 2.95e-11] > 0 (margin: z'(T) >= 70.187240)
+q = 404  (M = S^403 x S^403 x S^1 in S^808, lambda target 2q-1 = 807)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751399537294767698912118898339 +/- 3.45e-31]
+  G'(I)                                      = [1.3665055 +/- 0.0324]
+  r0 = pi - r(T/4)                           = [1.546698296292850951208127 +/- 3.66e-25]
+  T                                          = [0.1845499387950416769782715 +/- 4.27e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.3845818
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.36163616578689451334923 +/- 3.03e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.8 s
+CERTIFIED q=404: z'(T) in [70.3616361658 +/- 1.32e-11] > 0 (margin: z'(T) >= 70.361636)
+q = 406  (M = S^405 x S^405 x S^1 in S^812, lambda target 2q-1 = 811)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751483519098622691898118673861 +/- 5.26e-32]
+  G'(I)                                      = [1.3665048 +/- 0.0325]
+  r0 = pi - r(T/4)                           = [1.546757775788483157758659 +/- 1.53e-25]
+  T                                          = [0.1840943254352469649252383 +/- 8.20e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.4312124
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.53560053509006606602937 +/- 3.06e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 58.1 s
+CERTIFIED q=406: z'(T) in [70.5356005351 +/- 9.96e-12] > 0 (margin: z'(T) >= 70.535600)
+q = 408  (M = S^407 x S^407 x S^1 in S^816, lambda target 2q-1 = 815)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751566881617509478590811237962 +/- 2.33e-31]
+  G'(I)                                      = [1.3665042 +/- 0.0326]
+  r0 = pi - r(T/4)                           = [1.546816817020564281334898 +/- 1.90e-25]
+  T                                          = [0.1836420699266955129964147 +/- 8.60e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.4776080
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.70913690892769487864630 +/- 2.46e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 58.0 s
+CERTIFIED q=408: z'(T) in [70.7091369089 +/- 2.78e-11] > 0 (margin: z'(T) >= 70.709136)
+q = 410  (M = S^409 x S^409 x S^1 in S^820, lambda target 2q-1 = 819)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751649632425254876235454874705 +/- 4.05e-31]
+  G'(I)                                      = [1.3665036 +/- 0.0326]
+  r0 = pi - r(T/4)                           = [1.546875425344886969081612 +/- 4.58e-26]
+  T                                          = [0.1831931312256512020326622 +/- 3.95e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.5238982
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 2e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [70.88224843073343730178986 +/- 3.35e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 53.8 s
+CERTIFIED q=410: z'(T) in [70.8822484307 +/- 3.35e-11] > 0 (margin: z'(T) >= 70.882248)
+q = 412  (M = S^411 x S^411 x S^1 in S^824, lambda target 2q-1 = 823)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751731778966638270277741724473 +/- 4.85e-31]
+  G'(I)                                      = [1.3665030 +/- 0.0327]
+  r0 = pi - r(T/4)                           = [1.546933606026059131809292 +/- 7.07e-26]
+  T                                          = [0.1827474689873219701849199 +/- 2.40e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.5701055
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.05493820565022171457428 +/- 4.83e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.4 s
+CERTIFIED q=412: z'(T) in [71.0549382057 +/- 4.98e-11] > 0 (margin: z'(T) >= 71.054938)
+q = 414  (M = S^413 x S^413 x S^1 in S^828, lambda target 2q-1 = 827)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751813328560204935081374440877 +/- 4.33e-31]
+  G'(I)                                      = [1.3665024 +/- 0.0328]
+  r0 = pi - r(T/4)                           = [1.546991364239490300703421 +/- 3.95e-25]
+  T                                          = [0.1823050435506306948740349 +/- 3.71e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.6162568
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.22720930118007403089750 +/- 2.84e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.5 s
+CERTIFIED q=414: z'(T) in [71.2272093012 +/- 2.00e-11] > 0 (margin: z'(T) >= 71.227209)
+q = 416  (M = S^415 x S^415 x S^1 in S^832, lambda target 2q-1 = 831)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751894288401004754290029026351 +/- 3.45e-32]
+  G'(I)                                      = [1.3665018 +/- 0.0329]
+  r0 = pi - r(T/4)                           = [1.547048705073325352633410 +/- 6.77e-26]
+  T                                          = [0.1818658159233896827629550 +/- 1.46e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.6623465
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.39906474781983277235222 +/- 2.73e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 56.6 s
+CERTIFIED q=416: z'(T) in [71.3990647478 +/- 1.99e-11] > 0 (margin: z'(T) >= 71.399064)
+q = 418  (M = S^417 x S^417 x S^1 in S^836, lambda target 2q-1 = 835)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.751974665563258667450747746787 +/- 2.42e-31]
+  G'(I)                                      = [1.3665012 +/- 0.0330]
+  r0 = pi - r(T/4)                           = [1.547105633530327244257282 +/- 2.94e-25]
+  T                                          = [0.1814297477678661869468290 +/- 1.06e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.7084174
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.57050753968312639136226 +/- 3.10e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 56.7 s
+CERTIFIED q=418: z'(T) in [71.5705075397 +/- 1.69e-11] > 0 (margin: z'(T) >= 71.570507)
+q = 420  (M = S^419 x S^419 x S^1 in S^840, lambda target 2q-1 = 839)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752054467002955086190196744945 +/- 3.63e-31]
+  G'(I)                                      = [1.3665006 +/- 0.0330]
+  r0 = pi - r(T/4)                           = [1.547162154529710336421033 +/- 2.76e-25]
+  T                                          = [0.1809968013867268208923724 +/- 1.37e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.7543364
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.74154063510897395082655 +/- 2.43e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.1 s
+CERTIFIED q=420: z'(T) in [71.7415406351 +/- 8.99e-12] > 0 (margin: z'(T) >= 71.741540)
+q = 422  (M = S^421 x S^421 x S^1 in S^844, lambda target 2q-1 = 843)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752133699560378443275669619213 +/- 2.86e-31]
+  G'(I)                                      = [1.3665000 +/- 0.0331]
+  r0 = pi - r(T/4)                           = [1.547218272908925834023807 +/- 4.94e-25]
+  T                                          = [0.1805669397093491708019127 +/- 2.09e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.8001590
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [71.91216695725735910225866 +/- 4.82e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.0 s
+CERTIFIED q=422: z'(T) in [71.9121669573 +/- 4.27e-11] > 0 (margin: z'(T) >= 71.912166)
+q = 424  (M = S^423 x S^423 x S^1 in S^848, lambda target 2q-1 = 847)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752212369962571961147965643637 +/- 9.43e-32]
+  G'(I)                                      = [1.3664995 +/- 0.0332]
+  r0 = pi - r(T/4)                           = [1.547273993425400812455167 +/- 1.87e-25]
+  T                                          = [0.1801401262784893228564009 +/- 2.67e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.8459580
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.08238939469211653649580 +/- 7.95e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.2 s
+CERTIFIED q=424: z'(T) in [72.0823893947 +/- 7.91e-12] > 0 (margin: z'(T) >= 72.082389)
+q = 426  (M = S^425 x S^425 x S^1 in S^852, lambda target 2q-1 = 851)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752290484825736652839541113828 +/- 2.55e-31]
+  G'(I)                                      = [1.3664989 +/- 0.0333]
+  r0 = pi - r(T/4)                           = [1.547329320758232249807739 +/- 5.00e-25]
+  T                                          = [0.1797163252372944199815847 +/- 4.28e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.8992842
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.25221080195145969364221 +/- 1.21e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 196, time 57.3 s
+CERTIFIED q=426: z'(T) in [72.2522108020 +/- 4.86e-11] > 0 (margin: z'(T) >= 72.252210)
+q = 428  (M = S^427 x S^427 x S^1 in S^856, lambda target 2q-1 = 855)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752368050657568497451920056506 +/- 4.02e-32]
+  G'(I)                                      = [1.3664983 +/- 0.0334]
+  r0 = pi - r(T/4)                           = [1.547384259509837434231132 +/- 2.22e-25]
+  T                                          = [0.1792955013166497451205405 +/- 1.10e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 19.9583949
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.42163400010646849684093 +/- 1.94e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 57.0 s
+CERTIFIED q=428: z'(T) in [72.4216340001 +/- 6.48e-12] > 0 (margin: z'(T) >= 72.421634)
+q = 430  (M = S^429 x S^429 x S^1 in S^860, lambda target 2q-1 = 859)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752445073859535664431246285071 +/- 3.39e-32]
+  G'(I)                                      = [1.3664978 +/- 0.0334]
+  r0 = pi - r(T/4)                           = [1.547438814207562067929918 +/- 4.84e-25]
+  T                                          = [0.1788776198228501951857854 +/- 1.94e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.0032334
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.59066177730784620324112 +/- 3.62e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 57.2 s
+CERTIFIED q=430: z'(T) in [72.5906617773 +/- 7.86e-12] > 0 (margin: z'(T) >= 72.590661)
+q = 432  (M = S^431 x S^431 x S^1 in S^864, lambda target 2q-1 = 863)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752521560729097595626389679279 +/- 4.90e-31]
+  G'(I)                                      = [1.3664972 +/- 0.0335]
+  r0 = pi - r(T/4)                           = [1.547492989305247343332529 +/- 3.80e-25]
+  T                                          = [0.1784626466255863625729687 +/- 2.78e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.0479058
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.75929688932124513128955 +/- 4.59e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 57.3 s
+CERTIFIED q=432: z'(T) in [72.7592968893 +/- 2.13e-11] > 0 (margin: z'(T) >= 72.759296)
+q = 434  (M = S^433 x S^433 x S^1 in S^868, lambda target 2q-1 = 867)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752597517461867691422513138579 +/- 2.62e-31]
+  G'(I)                                      = [1.3664967 +/- 0.0336]
+  r0 = pi - r(T/4)                           = [1.547546789184757222786427 +/- 8.74e-26]
+  T                                          = [0.1780505481462357799810308 +/- 7.43e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.0925281
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [72.92754206005145201297921 +/- 4.27e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 57.6 s
+CERTIFIED q=434: z'(T) in [72.9275420601 +/- 4.86e-11] > 0 (margin: z'(T) >= 72.927542)
+q = 436  (M = S^435 x S^435 x S^1 in S^872, lambda target 2q-1 = 871)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752672950153721287002473410084 +/- 4.96e-31]
+  G'(I)                                      = [1.3664962 +/- 0.0337]
+  r0 = pi - r(T/4)                           = [1.547600218157467110689051 +/- 1.17e-25]
+  T                                          = [0.1776412913464502099053987 +/- 3.66e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.1371552
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.09539998205571502026818 +/- 5.54e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.4 s
+CERTIFIED q=436: z'(T) in [73.0953999821 +/- 4.44e-11] > 0 (margin: z'(T) >= 73.095399)
+q = 438  (M = S^437 x S^437 x S^1 in S^876, lambda target 2q-1 = 875)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752747864802850546892263184808 +/- 1.99e-31]
+  G'(I)                                      = [1.3664956 +/- 0.0338]
+  r0 = pi - r(T/4)                           = [1.547653280465715066168844 +/- 5.99e-26]
+  T                                          = [0.1772348437170301731268975 +/- 3.64e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.1817717
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.26287331704648611442141 +/- 1.73e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.5 s
+CERTIFIED q=438: z'(T) in [73.2628733170 +/- 4.65e-11] > 0 (margin: z'(T) >= 73.262873)
+q = 440  (M = S^439 x S^439 x S^1 in S^880, lambda target 2q-1 = 879)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752822267311767850293399333526 +/- 4.72e-31]
+  G'(I)                                      = [1.3664951 +/- 0.0338]
+  r0 = pi - r(T/4)                           = [1.547705980284216665214688 +/- 2.29e-25]
+  T                                          = [0.1768311732670782113576852 +/- 1.44e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.2263670
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 2e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.42996469638384425393836 +/- 4.60e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 54.8 s
+CERTIFIED q=440: z'(T) in [73.4299646964 +/- 1.62e-11] > 0 (margin: z'(T) >= 73.429964)
+q = 442  (M = S^441 x S^441 x S^1 in S^884, lambda target 2q-1 = 883)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752896163489259186198054169556 +/- 1.88e-31]
+  G'(I)                                      = [1.3664946 +/- 0.0339]
+  r0 = pi - r(T/4)                           = [1.547758321721444583447286 +/- 4.88e-26]
+  T                                          = [0.1764302485134226684486776 +/- 1.12e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.2707078
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.59667672155785715991725 +/- 4.56e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.7 s
+CERTIFIED q=442: z'(T) in [73.5966767216 +/- 4.22e-11] > 0 (margin: z'(T) >= 73.596676)
+q = 444  (M = S^443 x S^443 x S^1 in S^888, lambda target 2q-1 = 887)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.752969559052289025829728697179 +/- 3.21e-31]
+  G'(I)                                      = [1.3664941 +/- 0.0340]
+  r0 = pi - r(T/4)                           = [1.547810308820973934467694 +/- 5.71e-26]
+  T                                          = [0.1760320384703040527078707 +/- 1.69e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.3149595
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.76301196466113176656001 +/- 4.69e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.5 s
+CERTIFIED q=444: z'(T) in [73.7630119647 +/- 3.89e-11] > 0 (margin: z'(T) >= 73.763011)
+q = 446  (M = S^445 x S^445 x S^1 in S^892, lambda target 2q-1 = 891)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753042459627858090465641681420 +/- 4.58e-31]
+  G'(I)                                      = [1.3664936 +/- 0.0341]
+  r0 = pi - r(T/4)                           = [1.547861945562794363844533 +/- 4.94e-25]
+  T                                          = [0.1756365126393163103994931 +/- 4.73e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.3591828
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [73.92897296885179616887853 +/- 2.67e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.8 s
+CERTIFIED q=446: z'(T) in [73.9289729689 +/- 4.83e-11] > 0 (margin: z'(T) >= 73.928972)
+q = 448  (M = S^447 x S^447 x S^1 in S^896, lambda target 2q-1 = 895)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753114870754815385093142271505 +/- 1.50e-31]
+  G'(I)                                      = [1.3664931 +/- 0.0341]
+  r0 = pi - r(T/4)                           = [1.547913235864589865253580 +/- 1.48e-25]
+  T                                          = [0.1752436409995955978415664 +/- 6.45e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.4034477
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.09456224880714880979484 +/- 2.92e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.6 s
+CERTIFIED q=448: z'(T) in [74.0945622488 +/- 7.16e-12] > 0 (margin: z'(T) >= 74.094562)
+q = 450  (M = S^449 x S^449 x S^1 in S^900, lambda target 2q-1 = 899)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753186797885625822551645199268 +/- 2.53e-31]
+  G'(I)                                      = [1.3664926 +/- 0.0342]
+  r0 = pi - r(T/4)                           = [1.547964183582987253005366 +/- 4.29e-25]
+  T                                          = [0.1748533939982493871246487 +/- 3.79e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.4476752
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.25978229116820381541948 +/- 3.7e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 58.8 s
+CERTIFIED q=450: z'(T) in [74.2597822912 +/- 3.19e-11] > 0 (margin: z'(T) >= 74.259782)
+q = 452  (M = S^451 x S^451 x S^1 in S^904, lambda target 2q-1 = 903)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753258246388094718737847199512 +/- 1.03e-31]
+  G'(I)                                      = [1.3664921 +/- 0.0343]
+  r0 = pi - r(T/4)                           = [1.548014792514774194134650 +/- 3.14e-25]
+  T                                          = [0.1744657425410189787476577 +/- 4.08e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.4917836
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.42463555497535478141944 +/- 3.19e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 197, time 57.4 s
+CERTIFIED q=452: z'(T) in [74.4246355550 +/- 2.47e-11] > 0 (margin: z'(T) >= 74.424635)
+q = 454  (M = S^453 x S^453 x S^1 in S^908, lambda target 2q-1 = 907)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753329221547050397032846209022 +/- 7.67e-32]
+  G'(I)                                      = [1.3664916 +/- 0.0344]
+  r0 = pi - r(T/4)                           = [1.548065066398087673329108 +/- 2.35e-26]
+  T                                          = [0.1740806579831687237990948 +/- 5.99e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.5434097
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.58912447209537292650180 +/- 2.86e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 57.2 s
+CERTIFIED q=454: z'(T) in [74.5891244721 +/- 4.65e-12] > 0 (margin: z'(T) >= 74.589124)
+q = 456  (M = S^455 x S^455 x S^1 in S^912, lambda target 2q-1 = 911)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753399728565986099276131841440 +/- 3.39e-31]
+  G'(I)                                      = [1.3664911 +/- 0.0344]
+  r0 = pi - r(T/4)                           = [1.548115008913573735194746 +/- 3.58e-25]
+  T                                          = [0.1736981121205954790770064 +/- 3.00e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.6015307
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.75325144763994935295043 +/- 3.51e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 56.2 s
+CERTIFIED q=456: z'(T) in [74.7532514476 +/- 4.00e-11] > 0 (margin: z'(T) >= 74.753251)
+q = 458  (M = S^457 x S^457 x S^1 in S^916, lambda target 2q-1 = 915)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753469772568662361297304701101 +/- 4.33e-31]
+  G'(I)                                      = [1.3664906 +/- 0.0345]
+  r0 = pi - r(T/4)                           = [1.548164623685519320645911 +/- 1.09e-25]
+  T                                          = [0.1733180771811520310947847 +/- 2.06e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.6445881
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [74.91701886037598518100977 +/- 7.63e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 55.9 s
+CERTIFIED q=458: z'(T) in [74.9170188604 +/- 2.41e-11] > 0 (margin: z'(T) >= 74.917018)
+q = 460  (M = S^459 x S^459 x S^1 in S^920, lambda target 2q-1 = 919)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753539358600670973158889459931 +/- 1.43e-31]
+  G'(I)                                      = [1.3664901 +/- 0.0346]
+  r0 = pi - r(T/4)                           = [1.548213914282956987524115 +/- 3.71e-25]
+  T                                          = [0.1729405258161784296022782 +/- 4.32e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.6875966
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.08042906312782754618770 +/- 1.3e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 55.1 s
+CERTIFIED q=460: z'(T) in [75.0804290631 +/- 2.79e-11] > 0 (margin: z'(T) >= 75.080429)
+q = 462  (M = S^461 x S^461 x S^1 in S^924, lambda target 2q-1 = 923)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753608491630961607802675889776 +/- 1.43e-31]
+  G'(I)                                      = [1.3664897 +/- 0.0347]
+  r0 = pi - r(T/4)                           = [1.548262884220743279849858 +/- 2.26e-25]
+  T                                          = [0.1725654310922353683870363 +/- 3.97e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.7305297
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.24348438317164385903414 +/- 2.53e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 54.7 s
+CERTIFIED q=462: z'(T) in [75.2434843832 +/- 2.84e-11] > 0 (margin: z'(T) >= 75.243484)
+q = 464  (M = S^463 x S^463 x S^1 in S^928, lambda target 2q-1 = 927)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753677176553332166670321776650 +/- 2.51e-31]
+  G'(I)                                      = [1.3664892 +/- 0.0347]
+  r0 = pi - r(T/4)                           = [1.548311536960611485354992 +/- 4.07e-25]
+  T                                          = [0.1721927664830339410185146 +/- 1.63e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.7735129
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.40618712262212131872464 +/- 2.4e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 55.2 s
+CERTIFIED q=464: z'(T) in [75.4061871226 +/- 2.22e-11] > 0 (margin: z'(T) >= 75.406187)
+q = 466  (M = S^465 x S^465 x S^1 in S^932, lambda target 2q-1 = 931)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753745418187883857031740516782 +/- 1.12e-31]
+  G'(I)                                      = [1.3664887 +/- 0.0348]
+  r0 = pi - r(T/4)                           = [1.548359875912199497091246 +/- 4.07e-25]
+  T                                          = [0.1718225058615562821544035 +/- 3.83e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.8165398
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.56853955881167343820476 +/- 3.75e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 54.5 s
+CERTIFIED q=466: z'(T) in [75.5685395588 +/- 1.17e-11] > 0 (margin: z'(T) >= 75.568539)
+q = 468  (M = S^467 x S^467 x S^1 in S^936, lambda target 2q-1 = 935)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753813221282441983149795383212 +/- 3.62e-31]
+  G'(I)                                      = [1.3664883 +/- 0.0349]
+  r0 = pi - r(T/4)                           = [1.548407904434053471926666 +/- 1.46e-25]
+  T                                          = [0.1714546234923617813253045 +/- 4.44e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.8594871
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.73054394466233027336561 +/- 2.53e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 54.6 s
+CERTIFIED q=468: z'(T) in [75.7305439447 +/- 3.77e-11] > 0 (margin: z'(T) >= 75.730543)
+q = 470  (M = S^469 x S^469 x S^1 in S^940, lambda target 2q-1 = 939)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753880590513943401987094829182 +/- 2.36e-31]
+  G'(I)                                      = [1.3664878 +/- 0.0350]
+  r0 = pi - r(T/4)                           = [1.548455625834607956590623 +/- 7.42e-26]
+  T                                          = [0.1710890940240737260215084 +/- 2.48e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.9021924
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [75.89220250905048414561770 +/- 1.37e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 198, time 55.3 s
+CERTIFIED q=470: z'(T) in [75.8922025091 +/- 4.96e-11] > 0 (margin: z'(T) >= 75.892202)
+q = 472  (M = S^471 x S^471 x S^1 in S^944, lambda target 2q-1 = 943)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.753947530489791563872518938106 +/- 2.25e-31]
+  G'(I)                                      = [1.3664874 +/- 0.0350]
+  r0 = pi - r(T/4)                           = [1.548503043373143130576286 +/- 4.26e-25]
+  T                                          = [0.1707258924820413946813511 +/- 8.50e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.9448761
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.05351745716465790044836 +/- 4.12e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 199, time 55.2 s
+CERTIFIED q=472: z'(T) in [76.0535174572 +/- 3.54e-11] > 0 (margin: z'(T) >= 76.053517)
+q = 474  (M = S^473 x S^473 x S^1 in S^948, lambda target 2q-1 = 947)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754014045749180029345915378092 +/- 2.67e-31]
+  G'(I)                                      = [1.3664869 +/- 0.0351]
+  r0 = pi - r(T/4)                           = [1.548550160260719794624751 +/- 2.40e-25]
+  T                                          = [0.1703649942611727780708153 +/- 2.00e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 20.9876482
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.21449097085645814846363 +/- 9.30e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 199, time 57.0 s
+CERTIFIED q=474: z'(T) in [76.2144909709 +/- 4.36e-11] > 0 (margin: z'(T) >= 76.214490)
+q = 476  (M = S^475 x S^475 x S^1 in S^952, lambda target 2q-1 = 951)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754080140764385325245609431661 +/- 1.92e-31]
+  G'(I)                                      = [1.3664865 +/- 0.0352]
+  r0 = pi - r(T/4)                           = [1.548596979661092713666879 +/- 4.69e-26]
+  T                                          = [0.1700063751189332597841031 +/- 3.51e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.0304167
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.37512520898487148462907 +/- 3.32e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 199, time 57.0 s
+CERTIFIED q=476: z'(T) in [76.3751252090 +/- 1.52e-11] > 0 (margin: z'(T) >= 76.375125)
+q = 478  (M = S^477 x S^477 x S^1 in S^956, lambda target 2q-1 = 955)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754145819942029975953321372139 +/- 2.57e-31]
+  G'(I)                                      = [1.3664861 +/- 0.0352]
+  r0 = pi - r(T/4)                           = [1.548643504691602903957882 +/- 6.49e-26]
+  T                                          = [0.1696500111685057334098583 +/- 2.39e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.0731089
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.53542230775405737075136 +/- 8.8e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 199, time 58.1 s
+CERTIFIED q=478: z'(T) in [76.5354223078 +/- 4.60e-11] > 0 (margin: z'(T) >= 76.535422)
+q = 480  (M = S^479 x S^479 x S^1 in S^960, lambda target 2q-1 = 959)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754211087624316519524947054097 +/- 2.47e-31]
+  G'(I)                                      = [1.3664856 +/- 0.0353]
+  r0 = pi - r(T/4)                           = [1.548689738424049435677760 +/- 2.57e-25]
+  T                                          = [0.1692958788721077755127304 +/- 4.53e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.1383760
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.69538438104478719070650 +/- 4.15e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 58.0 s
+CERTIFIED q=480: z'(T) in [76.6953843810 +/- 4.48e-11] > 0 (margin: z'(T) >= 76.695384)
+q = 482  (M = S^481 x S^481 x S^1 in S^964, lambda target 2q-1 = 963)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754275948090233293175344979462 +/- 3.47e-31]
+  G'(I)                                      = [1.3664852 +/- 0.0354]
+  r0 = pi - r(T/4)                           = [1.548735683885541304461119 +/- 2.04e-25]
+  T                                          = [0.1689439550344616301808272 +/- 3.86e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.1800903
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [76.85501352073967494273836 +/- 3.71e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 58.4 s
+CERTIFIED q=482: z'(T) in [76.8550135207 +/- 3.97e-11] > 0 (margin: z'(T) >= 76.855013)
+q = 484  (M = S^483 x S^483 x S^1 in S^968, lambda target 2q-1 = 967)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754340405556732748214352830356 +/- 1.69e-31]
+  G'(I)                                      = [1.3664848 +/- 0.0354]
+  r0 = pi - r(T/4)                           = [1.548781344059329908136920 +/- 1.25e-25]
+  T                                          = [0.1685942167964128926831154 +/- 4.72e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.2216112
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 3e-30]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 3e-30]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.01431179704234111373185 +/- 2.25e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 53.9 s
+CERTIFIED q=484: z'(T) in [77.0143117970 +/- 4.24e-11] > 0 (margin: z'(T) >= 77.014311)
+q = 486  (M = S^485 x S^485 x S^1 in S^972, lambda target 2q-1 = 971)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754404464179883031014874105015 +/- 9.82e-32]
+  G'(I)                                      = [1.3664844 +/- 0.0355]
+  r0 = pi - r(T/4)                           = [1.548826721885622648377836 +/- 2.70e-25]
+  T                                          = [0.1682466416286939069553205 +/- 1.29e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.2631112
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 3e-30]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 3e-30]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.17328125879064748229373 +/- 4.93e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 53.4 s
+CERTIFIED q=486: z'(T) in [77.1732812588 +/- 9.38e-12] > 0 (margin: z'(T) >= 77.173281)
+q = 488  (M = S^487 x S^487 x S^1 in S^976, lambda target 2q-1 = 975)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754468128055993543898680125150 +/- 3.91e-31]
+  G'(I)                                      = [1.3664840 +/- 0.0356]
+  r0 = pi - r(T/4)                           = [1.548871820262378160956680 +/- 4.48e-25]
+  T                                          = [0.1679012073258280143685202 +/- 1.92e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.3046915
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.33192393376413691651174 +/- 3.81e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 56.7 s
+CERTIFIED q=488: z'(T) in [77.3319239338 +/- 3.59e-11] > 0 (margin: z'(T) >= 77.331923)
+q = 490  (M = S^489 x S^489 x S^1 in S^980, lambda target 2q-1 = 979)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754531401222715177919646121183 +/- 4.02e-31]
+  G'(I)                                      = [1.3664835 +/- 0.0357]
+  r0 = pi - r(T/4)                           = [1.548916642046083662861235 +/- 3.36e-25]
+  T                                          = [0.1675578920001709097038846 +/- 3.12e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.3463664
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.49024182898580866433327 +/- 1.03e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 56.1 s
+CERTIFIED q=490: z'(T) in [77.4902418290 +/- 1.43e-11] > 0 (margin: z'(T) >= 77.490241)
+q = 492  (M = S^491 x S^491 x S^1 in S^984, lambda target 2q-1 = 983)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754594287660115888376929776657 +/- 2.17e-31]
+  G'(I)                                      = [1.3664831 +/- 0.0357]
+  r0 = pi - r(T/4)                           = [1.548961190052514889607384 +/- 2.40e-25]
+  T                                          = [0.1672166740760854746249571 +/- 2.34e-26]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.3879125
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.64823693101835617569016 +/- 4.73e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 54.8 s
+CERTIFIED q=492: z'(T) in [77.6482369310 +/- 1.84e-11] > 0 (margin: z'(T) >= 77.648236)
+q = 494  (M = S^493 x S^493 x S^1 in S^988, lambda target 2q-1 = 987)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754656791291732263472855833941 +/- 4.64e-31]
+  G'(I)                                      = [1.3664827 +/- 0.0358]
+  r0 = pi - r(T/4)                           = [1.549005467057479081692964 +/- 9.31e-26]
+  T                                          = [0.1668775322842465693635411 +/- 1.19e-28]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.4293477
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.80591120625499114203076 +/- 7.2e-26]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 52.0 s
+CERTIFIED q=494: z'(T) in [77.8059112063 +/- 4.51e-11] > 0 (margin: z'(T) >= 77.805911)
+q = 496  (M = S^495 x S^495 x S^1 in S^992, lambda target 2q-1 = 991)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754718915985597716813981806068 +/- 3.77e-31]
+  G'(I)                                      = [1.3664823 +/- 0.0359]
+  r0 = pi - r(T/4)                           = [1.549049475797541465231670 +/- 4.92e-25]
+  T                                          = [0.1665404456560723699680010 +/- 4.53e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.4707522
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [77.96326660120497418718144 +/- 5.00e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 49.1 s
+CERTIFIED q=496: z'(T) in [77.9632666012 +/- 4.99e-12] > 0 (margin: z'(T) >= 77.963266)
+q = 498  (M = S^497 x S^497 x S^1 in S^996, lambda target 2q-1 = 995)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754780665555247915412162079101 +/- 4.43e-31]
+  G'(I)                                      = [1.3664819 +/- 0.0360]
+  r0 = pi - r(T/4)                           = [1.549093218970735658378606 +/- 1.09e-25]
+  T                                          = [0.1662053935182789414485430 +/- 8.26e-27]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.5122542
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [78.12030504277396948996474 +/- 1.52e-25]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 46.5 s
+CERTIFIED q=498: z'(T) in [78.1203050428 +/- 2.61e-11] > 0 (margin: z'(T) >= 78.120305)
+q = 500  (M = S^499 x S^499 x S^1 in S^1000, lambda target 2q-1 = 999)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.754842043760704036449704612995 +/- 2.09e-31]
+  G'(I)                                      = [1.3664815 +/- 0.0360]
+  r0 = pi - r(T/4)                           = [1.549136699237258422188680 +/- 2.03e-25]
+  T                                          = [0.1658723554875548366316678 +/- 6.29e-28]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 21.5537329
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 1e-29]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [78.27702843853933756039904 +/- 1.41e-24]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 200, time 45.6 s
+CERTIFIED q=500: z'(T) in [78.2770284385 +/- 3.94e-11] > 0 (margin: z'(T) >= 78.277028)

@@ -1,0 +1,18 @@
+q = 2  (M = S^1 x S^1 x S^1 in S^4, lambda target 2q-1 = 3)
+  theta0 (unique zero of G in [m-0.0001, m+0.0001])  = [0.188723706979246892122856001404 +/- 2.10e-31]
+  G'(I)                                      = [1.4166031 +/- 0.0249]
+  r0 = pi - r(T/4)                           = [1.232150547194343398112836 +/- 6.92e-26]
+  T                                          = [2.912140758507544556304906 +/- 1.14e-25]
+  min D over [0,T/4] boxes (alpha' > 0)      >= 1.0540297
+  z(T/2) (structurally = -1)                 = [-1.000000000000000000000000 +/- 1e-29]
+  W(T/2) (structurally = 1)                  = [1.000000000000000000000000 +/- 3e-30]
+  z'(T) = 2 z(T/2) z'(T/2) / W(T/2)          = [5.818786415085339023649510 +/- 1.18e-25]
+  z'(T) by direct integration over [0,T]     = [5.818786415085339023649510 +/- 1.18e-25]
+  (r,theta)(T) - (pi/2, theta0)              = [1.1828e-36 +/- 3.89e-31] , [4.1673e-36 +/- 3.41e-31]
+  hypothesis theta0_in_(0,pi/4)           OK
+  hypothesis D>0_on_[0,pi/2]              OK
+  hypothesis rmax_in_(pi/2,pi)            OK
+  hypothesis theta_range_in_(0,pi/2)      OK
+  hypothesis r_range_in_(0,pi)            OK
+  steps 217, time 101.3 s
+CERTIFIED q=2: z'(T) in [5.81878641509 +/- 4.67e-12] > 0 (margin: z'(T) >= 5.818786)
